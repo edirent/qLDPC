@@ -5,3 +5,4 @@ bbeval2
 wit
 isd
 __pycache__/
+!*.c
