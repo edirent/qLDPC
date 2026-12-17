@@ -1,0 +1,21 @@
+6x6 k=4: 560 sig-pairs -> 2880 inequivalent codes (2880 connected); max d_ub=8; survivors=720  [12s]
+6x6 k=8: 636 sig-pairs -> 1608 inequivalent codes (708 connected); max d_ub=6; survivors=360  [5s]
+6x6 k=12: 128 sig-pairs -> 64 inequivalent codes (24 connected); max d_ub=6; survivors=24  [0s]
+6x6 k=16: 184 sig-pairs -> 114 inequivalent codes (24 connected); max d_ub=2; survivors=24  [0s]
+6x6 k=24: 60 sig-pairs -> 40 inequivalent codes (0 connected); max d_ub=0; survivors=0  [0s]
+6x6 k=32: 12 sig-pairs -> 6 inequivalent codes (0 connected); max d_ub=0; survivors=0  [0s]
+6x6 k=48: 4 sig-pairs -> 4 inequivalent codes (0 connected); max d_ub=0; survivors=0  [0s]
+total 18s
+6x8 k=4: 68 sig-pairs -> 2560 inequivalent codes (2560 connected); max d_ub=12; survivors=256  [7s]
+6x8 k=8: 72 sig-pairs -> 1088 inequivalent codes (464 connected); max d_ub=8; survivors=216  [5s]
+6x8 k=16: 40 sig-pairs -> 82 inequivalent codes (0 connected); max d_ub=0; survivors=0  [0s]
+6x8 k=32: 15 sig-pairs -> 10 inequivalent codes (0 connected); max d_ub=0; survivors=0  [0s]
+6x8 k=64: 1 sig-pairs -> 1 inequivalent codes (0 connected); max d_ub=0; survivors=0  [0s]
+total 13s
+4x12 k=4: 1376 sig-pairs -> 2560 inequivalent codes (2560 connected); max d_ub=12; survivors=224  [7s]
+4x12 k=8: 772 sig-pairs -> 800 inequivalent codes (320 connected); max d_ub=6; survivors=80  [2s]
+4x12 k=12: 96 sig-pairs -> 48 inequivalent codes (48 connected); max d_ub=6; survivors=48  [1s]
+4x12 k=16: 240 sig-pairs -> 322 inequivalent codes (96 connected); max d_ub=4; survivors=32  [1s]
+4x12 k=32: 15 sig-pairs -> 10 inequivalent codes (0 connected); max d_ub=0; survivors=0  [0s]
+4x12 k=64: 1 sig-pairs -> 1 inequivalent codes (0 connected); max d_ub=0; survivors=0  [0s]
+total 11s

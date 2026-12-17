@@ -1,0 +1,2 @@
+PROVEN_GT 21 nodes=2554159402
+elapsed 1874s

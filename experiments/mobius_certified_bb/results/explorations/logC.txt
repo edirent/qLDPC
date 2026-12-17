@@ -1,0 +1,4 @@
+[1x127] done 6000 cand in 113s; frontier: [(14, 16)]
+[1x93] done 6000 cand in 45s; frontier: [(4, 18), (10, 14), (14, 10), (20, 2)]
+[1x60] done 6000 cand in 10s; frontier: [(4, 14), (8, 12)]
+[2x30] done 6000 cand in 13s; frontier: [(4, 14), (8, 12), (16, 6)]

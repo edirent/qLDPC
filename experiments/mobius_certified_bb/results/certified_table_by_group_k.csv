@@ -1,0 +1,948 @@
+weight,group,l,m,n,k,d,status,Q,A,B,codes_with_k,connected,k_coverage
+6,Z1xZ9,1,9,18,4,4,certified_optimal,3.556,1 + y + y^2,1 + y + y^5,3,3,all k
+6,Z3xZ3,3,3,18,4,4,certified_optimal,3.556,1 + y + x,1 + y + x^2y,8,8,all k
+6,Z3xZ3,3,3,18,8,2,certified_optimal,1.778,1 + y + y^2,1 + x + x^2,3,3,all k
+6,Z1xZ12,1,12,24,4,4,certified_optimal,2.667,1 + y + y^2,1 + y + y^5,10,10,all k
+6,Z2xZ6,2,6,24,4,4,certified_optimal,2.667,1 + y + y^2,1 + y + xy^2,5,5,all k
+6,Z2xZ6,2,6,24,8,2,certified_optimal,1.333,1 + y + xy^2,1 + y + xy^2,4,2,all k
+6,Z1xZ14,1,14,28,6,4,certified_optimal,3.429,1 + y + y^3,1 + y + y^10,4,4,all k
+6,Z1xZ15,1,15,30,4,6,certified_optimal,4.8,1 + y + y^2,1 + y^2 + y^7,14,14,all k
+6,Z1xZ15,1,15,30,8,4,certified_optimal,4.267,1 + y + y^4,1 + y^2 + y^8,3,3,all k
+6,Z1xZ18,1,18,36,4,6,certified_optimal,4.0,1 + y + y^2,1 + y^2 + y^7,21,21,all k
+6,Z3xZ6,3,6,36,4,6,certified_optimal,4.0,1 + y + x,1 + y + x^2y^4,35,35,all k
+6,Z3xZ6,3,6,36,8,4,certified_optimal,3.556,1 + y + y^2,1 + x + x^2y^3,14,6,all k
+6,Z1xZ21,1,21,42,4,6,certified_optimal,3.429,1 + y + y^2,1 + y + y^8,33,33,all k
+6,Z1xZ21,1,21,42,6,6,certified_optimal,5.143,1 + y + y^3,1 + y^2 + y^13,10,10,all k
+6,Z1xZ21,1,21,42,10,4,certified_optimal,3.81,1 + y + y^5,1 + y^2 + y^10,2,2,all k
+6,Z1xZ21,1,21,42,12,2,certified_optimal,1.143,1 + y^3 + y^9,1 + y^7 + y^14,1,1,all k
+6,Z1xZ24,1,24,48,4,8,certified_optimal,5.333,1 + y + y^2,1 + y^2 + y^10,64,64,all k
+6,Z2xZ12,2,12,48,4,6,certified_optimal,3.0,1 + y + y^2,1 + y^2 + xy^4,38,38,all k
+6,Z2xZ12,2,12,48,8,4,certified_optimal,2.667,1 + y + xy^2,1 + y + xy^8,24,6,all k
+6,Z1xZ27,1,27,54,4,8,certified_optimal,4.741,1 + y + y^2,1 + y^4 + y^11,45,45,all k
+6,Z3xZ9,3,9,54,4,8,certified_optimal,4.741,1 + y + x,1 + y + x^2y^4,95,95,all k
+6,Z3xZ9,3,9,54,8,6,certified_optimal,5.333,1 + y + y^2,1 + x + x^2y^3,11,11,all k
+6,Z1xZ28,1,28,56,6,8,certified_optimal,6.857,1 + y + y^3,1 + y^5 + y^11,26,26,all k
+6,Z2xZ14,2,14,56,6,6,certified_optimal,3.857,1 + y + y^3,1 + y^4 + xy^5,17,17,all k
+6,Z2xZ14,2,14,56,12,4,certified_optimal,3.429,1 + y + xy^3,1 + y^2 + y^6,6,2,all k
+6,Z1xZ30,1,30,60,4,8,certified_optimal,4.267,1 + y + y^2,1 + y^2 + y^10,102,102,all k
+6,Z1xZ30,1,30,60,8,6,certified_optimal,4.8,1 + y + y^4,1 + y^2 + y^23,31,17,all k
+6,Z1xZ31,1,31,62,10,6,certified_optimal,5.806,1 + y + y^12,1 + y^3 + y^8,5,5,all k
+6,Z1xZ33,1,33,66,4,10,certified_optimal,6.061,1 + y + y^5,1 + y + y^23,83,83,all k
+6,Z1xZ35,1,35,70,6,8,certified_optimal,5.486,1 + y + y^3,1 + y^2 + y^13,38,38,all k
+6,Z1xZ36,1,36,72,4,10,certified_optimal,5.556,1 + y + y^5,1 + y^2 + y^13,138,138,all k
+6,Z2xZ18,2,18,72,4,8,certified_optimal,3.556,1 + y + y^2,1 + y + xy^5,75,75,all k
+6,Z2xZ18,2,18,72,8,6,certified_optimal,4.0,1 + y + xy^2,1 + y + xy^8,33,12,all k
+6,Z3xZ12,3,12,72,4,8,certified_optimal,3.556,1 + y + y^2,1 + y^2 + x,256,256,all k
+6,Z3xZ12,3,12,72,8,8,certified_optimal,7.111,1 + y + y^5,1 + x + x^2y^9,65,30,all k
+6,Z6xZ6,6,6,72,4,8,certified_optimal,3.556,1 + y + x,1 + y + x^2y,117,117,all k
+6,Z6xZ6,6,6,72,8,6,certified_optimal,4.0,1 + y + x,1 + y + x^3y^2,67,32,all k
+6,Z6xZ6,6,6,72,12,6,certified_optimal,6.0,1 + y + x^3y^2,1 + x + x^2y^3,11,6,all k
+6,Z6xZ6,6,6,72,16,2,certified_optimal,0.889,1 + y + x^3y^2,1 + x^2 + x^4,17,3,all k
+6,Z1xZ39,1,39,78,4,10,certified_optimal,5.128,1 + y + y^2,1 + y^2 + y^16,132,132,all k
+6,Z1xZ42,1,42,84,4,10,certified_optimal,4.762,1 + y + y^2,1 + y^2 + y^13,229,229,all k
+6,Z1xZ42,1,42,84,6,10,certified_optimal,7.143,1 + y + y^3,1 + y^8 + y^31,106,106,all k
+6,Z1xZ42,1,42,84,10,6,certified_optimal,4.286,1 + y + y^5,1 + y^2 + y^31,8,8,all k
+6,Z1xZ42,1,42,84,12,4,certified_optimal,2.286,1 + y^3 + y^9,1 + y^7 + y^14,13,3,all k
+6,Z1xZ45,1,45,90,4,12,certified_optimal,6.4,1 + y + y^5,1 + y^8 + y^34,192,192,all k
+6,Z1xZ45,1,45,90,8,8,certified_optimal,5.689,1 + y + y^4,1 + y^6 + y^13,30,30,all k
+6,Z3xZ15,3,15,90,4,10,certified_optimal,4.444,1 + y + y^2,1 + y^2 + xy^3,376,376,all k
+6,Z3xZ15,3,15,90,8,10,certified_optimal,8.889,1 + y + y^5,1 + x + x^2y^3,107,107,all k
+6,Z3xZ15,3,15,90,12,6,certified_optimal,4.8,1 + y + xy^2,1 + y^4 + xy^8,20,6,all k
+6,Z3xZ15,3,15,90,16,2,certified_optimal,0.711,1 + y + y^4,1 + x + x^2,3,3,all k
+6,Z1xZ48,1,48,96,4,12,certified_optimal,6.0,1 + y + y^5,1 + y^7 + y^17,348,348,all k
+6,Z2xZ24,2,24,96,4,12,certified_optimal,6.0,1 + y + y^8,1 + y^2 + xy^7,288,288,all k
+6,Z2xZ24,2,24,96,8,8,certified_optimal,5.333,1 + y + xy^2,1 + y + xy^8,152,36,all k
+6,Z4xZ12,4,12,96,4,12,certified_optimal,6.0,1 + y + xy^2,1 + y^2 + x^3y^4,176,176,all k
+6,Z4xZ12,4,12,96,8,6,certified_optimal,3.0,1 + y + xy^2,1 + y^2 + x^2y^10,54,16,all k
+6,Z4xZ12,4,12,96,12,6,certified_optimal,4.5,1 + y + xy^2,1 + y^5 + x^3y,3,3,all k
+6,Z4xZ12,4,12,96,16,4,certified_optimal,2.667,1 + y + xy^2,1 + y^2 + x^2y^4,24,3,all k
+6,Z1xZ49,1,49,98,6,12,certified_optimal,8.816,1 + y + y^3,1 + y^10 + y^22,84,84,all k
+6,Z7xZ7,7,7,98,6,12,certified_optimal,8.816,1 + y + x,1 + xy^3 + x^4y^4,246,246,all k
+6,Z7xZ7,7,7,98,12,4,certified_optimal,1.959,1 + y + y^3,1 + x + x^2y,66,66,all k
+6,Z7xZ7,7,7,98,18,4,certified_optimal,2.939,1 + y + y^3,1 + x + x^3,14,14,all k
+6,Z1xZ51,1,51,102,4,12,certified_optimal,5.647,1 + y + y^2,1 + y^5 + y^16,244,244,all k
+6,Z1xZ54,1,54,108,4,12,certified_optimal,5.333,1 + y + y^2,1 + y^2 + y^16,396,396,all k
+6,Z3xZ18,3,18,108,4,12,certified_optimal,5.333,1 + y + y^2,1 + y^2 + xy^4,688,688,all k
+6,Z3xZ18,3,18,108,8,10,certified_optimal,7.407,1 + y + y^5,1 + x + x^2y^3,174,79,all k
+6,Z1xZ56,1,56,112,6,12,certified_optimal,7.714,1 + y + y^3,1 + y^5 + y^25,184,184,all k
+6,Z2xZ28,2,28,112,6,12,certified_optimal,7.714,1 + y + y^3,1 + y^5 + xy^11,122,122,all k
+6,Z2xZ28,2,28,112,12,8,certified_optimal,6.857,1 + y + xy^3,1 + y^2 + y^20,60,8,all k
+6,Z1xZ57,1,57,114,4,14,certified_optimal,6.877,1 + y + y^5,1 + y^8 + y^43,365,365,all k
+6,Z1xZ60,1,60,120,4,14,certified_optimal,6.533,1 + y + y^5,1 + y^8 + y^37,752,752,all k
+6,Z1xZ60,1,60,120,8,12,certified_optimal,9.6,1 + y + y^4,1 + y^9 + y^22,230,128,all k
+6,Z2xZ30,2,30,120,4,12,certified_optimal,4.8,1 + y + y^2,1 + y^2 + xy^7,372,372,all k
+6,Z2xZ30,2,30,120,8,12,certified_optimal,9.6,1 + y + xy^4,1 + y^7 + xy^24,230,124,all k
+6,Z2xZ30,2,30,120,16,6,certified_optimal,4.8,1 + y + xy^4,1 + y^4 + y^16,39,6,all k
+6,Z1xZ62,1,62,124,10,10,certified_optimal,8.065,1 + y + y^12,1 + y^4 + y^17,45,45,all k
+6,Z1xZ63,1,63,126,4,14,certified_optimal,6.222,1 + y + y^5,1 + y^2 + y^46,462,462,all k
+6,Z1xZ63,1,63,126,6,14,certified_optimal,9.333,1 + y + y^5,1 + y^16 + y^45,198,198,all k
+6,Z1xZ63,1,63,126,10,10,certified_optimal,7.937,1 + y + y^5,1 + y^8 + y^19,18,18,all k
+6,Z1xZ63,1,63,126,12,10,certified_optimal,9.524,1 + y + y^6,1 + y^11 + y^25,54,21,all k
+6,Z1xZ63,1,63,126,16,4,certified_optimal,2.032,1 + y + y^8,1 + y^2 + y^16,3,3,all k
+6,Z3xZ21,3,21,126,4,14,certified_optimal,6.222,1 + y + y^8,1 + y^2 + xy^4,1029,1029,all k
+6,Z3xZ21,3,21,126,6,12,certified_optimal,6.857,1 + y + y^3,1 + y^5 + xy^4,121,121,all k
+6,Z3xZ21,3,21,126,8,10,certified_optimal,6.349,1 + y + y^5,1 + x + x^2y^3,96,96,all k
+6,Z3xZ21,3,21,126,10,10,certified_optimal,7.937,1 + y + xy^3,1 + y^8 + x^2y^3,48,48,all k
+6,Z3xZ21,3,21,126,12,6,certified_optimal,3.429,1 + y + y^3,1 + x + x^2y^7,48,15,all k
+6,Z3xZ21,3,21,126,14,6,certified_optimal,4.0,1 + y + y^5,1 + xy + x^2y^5,6,6,all k
+6,Z3xZ21,3,21,126,20,2,certified_optimal,0.635,1 + y + y^5,1 + x + x^2,3,3,all k
+6,Z1xZ66,1,66,132,4,14,certified_optimal,5.939,1 + y + y^2,1 + y^11 + y^28,787,787,all k
+6,Z1xZ69,1,69,138,4,14,certified_optimal,5.681,1 + y + y^2,1 + y^7 + y^32,533,533,all k
+6,Z1xZ70,1,70,140,6,14,certified_optimal,8.4,1 + y + y^3,1 + y^10 + y^22,426,426,all k
+6,Z1xZ72,1,72,144,4,16,certified_optimal,7.111,1 + y + y^11,1 + y^8 + y^34,1008,1008,all k
+6,Z2xZ36,2,36,144,4,14,certified_optimal,5.444,1 + y + y^5,1 + y^2 + xy^13,654,654,all k
+6,Z2xZ36,2,36,144,8,12,certified_optimal,8.0,1 + y + xy^2,1 + y^5 + xy^13,357,84,all k
+6,Z3xZ24,3,24,144,4,14,certified_optimal,5.444,1 + y + y^2,1 + y^4 + xy^6,1976,1976,all k
+6,Z3xZ24,3,24,144,8,12,certified_optimal,8.0,1 + y + y^5,1 + xy + x^2y^11,448,192,all k
+6,Z6xZ12,6,12,144,4,14,certified_optimal,5.444,1 + y + x,1 + y^2 + x^5y^9,924,924,all k
+6,Z6xZ12,6,12,144,8,12,certified_optimal,8.0,1 + y + x,1 + y^5 + x^3y,606,176,all k
+6,Z6xZ12,6,12,144,12,12,certified_optimal,12.0,1 + y + x^3y^2,1 + x + x^2y^3,62,24,all k
+6,Z6xZ12,6,12,144,16,4,certified_optimal,1.778,1 + y + x^3y^2,1 + x^2 + x^4y^6,165,6,all k
+6,Z1xZ73,1,73,146,18,4,certified_optimal,1.973,1 + y + y^9,1 + y^2 + y^18,3,3,all k
+6,Z1xZ75,1,75,150,4,16,certified_optimal,6.827,1 + y + y^5,1 + y^8 + y^49,754,754,all k
+6,Z1xZ75,1,75,150,8,12,certified_optimal,7.68,1 + y + y^4,1 + y^6 + y^28,117,117,all k
+6,Z5xZ15,5,15,150,4,14,certified_optimal,5.227,1 + y + xy^2,1 + y^2 + x^2y^10,541,541,all k
+6,Z5xZ15,5,15,150,8,12,certified_optimal,7.68,1 + y + x,1 + y^2 + xy^12,441,441,all k
+6,Z5xZ15,5,15,150,16,8,certified_optimal,6.827,1 + y + y^4,1 + x + x^3y^5,20,20,all k
+6,Z1xZ77,1,77,154,6,16,certified_optimal,9.974,1 + y + y^5,1 + y^16 + y^59,304,304,all k
+6,Z1xZ78,1,78,156,4,16,certified_optimal,6.564,1 + y + y^5,1 + y + y^23,1236,1236,all k
+6,Z1xZ81,1,81,162,4,16,certified_optimal,6.321,1 + y + y^5,1 + y + y^62,783,783,all k
+6,Z3xZ27,3,27,162,4,16,certified_optimal,6.321,1 + y + y^5,1 + y^2 + xy^6,1462,1462,all k
+6,Z3xZ27,3,27,162,8,14,certified_optimal,9.679,1 + y + y^5,1 + x + x^2y^12,148,148,all k
+6,Z9xZ9,9,9,162,4,16,certified_optimal,6.321,1 + y + x,1 + y + x^3y^2,702,702,all k
+6,Z9xZ9,9,9,162,8,12,certified_optimal,7.111,1 + y + x^3y^2,1 + x + x^2y^3,135,135,all k
+6,Z1xZ84,1,84,168,4,18,certified_optimal,7.714,1 + y + y^26,1 + y^4 + y^14,1712,1712,all k
+6,Z1xZ84,1,84,168,6,16,certified_optimal,9.143,1 + y + y^3,1 + y^20 + y^58,828,828,all k
+6,Z1xZ84,1,84,168,10,12,certified_optimal,8.571,1 + y + y^5,1 + y^8 + y^61,52,52,all k
+6,Z1xZ84,1,84,168,12,8,certified_optimal,4.571,1 + y^3 + y^9,1 + y^7 + y^35,126,20,all k
+6,Z2xZ42,2,42,168,4,16,certified_optimal,6.095,1 + y + y^5,1 + y + xy^14,866,866,all k
+6,Z2xZ42,2,42,168,6,16,certified_optimal,9.143,1 + y + y^12,1 + y^9 + xy^17,404,404,all k
+6,Z2xZ42,2,42,168,8,14,certified_optimal,9.333,1 + y + xy^2,1 + y^5 + xy^19,383,148,all k
+6,Z2xZ42,2,42,168,10,12,certified_optimal,8.571,1 + y + xy^5,1 + y^11 + xy^13,29,29,all k
+6,Z2xZ42,2,42,168,12,10,certified_optimal,7.143,1 + y + xy^3,1 + y^4 + y^26,165,47,all k
+6,Z2xZ42,2,42,168,14,10,certified_optimal,8.333,1 + y + xy^5,1 + y^11 + xy^34,5,5,all k
+6,Z2xZ42,2,42,168,16,6,certified_optimal,3.429,1 + y + xy^5,1 + y^13 + xy^32,34,1,all k
+6,Z2xZ42,2,42,168,20,6,certified_optimal,4.286,1 + y + xy^5,1 + y^4 + y^20,11,3,all k
+6,Z2xZ42,2,42,168,24,4,certified_optimal,2.286,1 + y^6 + y^18,1 + y^7 + xy^14,18,3,all k
+6,Z1xZ85,1,85,170,16,10,certified_optimal,9.412,1 + y + y^16,1 + y^4 + y^64,4,4,all k
+6,Z1xZ87,1,87,174,4,18,certified_optimal,7.448,1 + y + y^5,1 + y^16 + y^53,986,986,all k
+6,Z1xZ90,1,90,180,4,18,certified_optimal,7.2,1 + y + y^5,1 + y^7 + y^41,2112,2112,all k
+6,Z1xZ90,1,90,180,8,16,certified_optimal,11.378,1 + y + y^4,1 + y^23 + y^62,522,330,all k
+6,Z3xZ30,3,30,180,4,18,certified_optimal,7.2,1 + y + y^5,1 + y^14 + xy,3168,3168,all k
+6,Z3xZ30,3,30,180,8,16,certified_optimal,11.378,1 + y + y^5,1 + xy + x^2y^17,1203,827,all k
+6,Z3xZ30,3,30,180,12,10,certified_optimal,6.667,1 + y + xy^2,1 + y^4 + xy^8,140,38,all k
+6,Z3xZ30,3,30,180,16,4,certified_optimal,1.422,1 + y + y^4,1 + x + x^2y^15,122,15,all k
+6,Z1xZ91,1,91,182,6,18,certified_optimal,10.681,1 + y + y^12,1 + y^17 + y^65,570,570,all k
+6,Z1xZ93,1,93,186,4,18,certified_optimal,6.968,1 + y + y^5,1 + y^7 + y^68,1197,1197,all k
+6,Z1xZ93,1,93,186,10,14,certified_optimal,10.538,1 + y + y^12,1 + y^8 + y^34,110,110,all k
+6,Z1xZ93,1,93,186,14,10,certified_optimal,7.527,1 + y + y^14,1 + y^4 + y^56,10,10,all k
+6,Z1xZ93,1,93,186,20,2,certified_optimal,0.43,1 + y^3 + y^36,1 + y^31 + y^62,1,1,all k
+6,Z1xZ96,1,96,192,4,18,certified_optimal,6.75,1 + y + y^5,1 + y^4 + y^41,2204,2204,all k
+6,Z2xZ48,2,48,192,4,18,certified_optimal,6.75,1 + y + y^5,1 + y^11 + xy^7,1784,1784,all k
+6,Z2xZ48,2,48,192,8,16,certified_optimal,10.667,1 + y + xy^2,1 + y^5 + xy^37,998,248,all k
+6,Z4xZ24,4,24,192,4,18,certified_optimal,6.75,1 + y + x^2y^5,1 + xy^2 + x^2y^22,1344,1344,all k
+6,Z4xZ24,4,24,192,8,12,certified_optimal,6.0,1 + y + xy^2,1 + y^2 + x^2y^10,608,64,all k
+6,Z4xZ24,4,24,192,12,12,certified_optimal,9.0,1 + y + xy^2,1 + y^7 + x^3y^8,12,12,all k
+6,Z4xZ24,4,24,192,16,8,certified_optimal,5.333,1 + y + xy^2,1 + y^2 + x^2y^16,260,10,all k
+6,Z1xZ98,1,98,196,6,18,certified_optimal,9.918,1 + y + y^5,1 + y^9 + y^73,931,931,all k
+6,Z7xZ14,7,14,196,6,18,certified_optimal,9.918,1 + y + x,1 + y^4 + x^3y^10,992,992,all k
+6,Z7xZ14,7,14,196,12,8,certified_optimal,3.918,1 + y + y^3,1 + x + x^2y,513,267,all k
+6,Z7xZ14,7,14,196,18,8,certified_optimal,5.878,1 + y + y^3,1 + x + x^3y^7,56,56,all k
+6,Z1xZ99,1,99,198,4,18,certified_optimal,6.545,1 + y + y^5,1 + y^4 + y^23,1551,1551,all k
+6,Z3xZ33,3,33,198,4,18,certified_optimal,6.545,1 + y + y^5,1 + y^4 + xy^5,2733,2733,all k
+6,Z3xZ33,3,33,198,8,16,certified_optimal,10.343,1 + y + y^5,1 + x + x^2y^15,249,249,all k
+6,Z1xZ102,1,102,204,4,20,optimum_upper_bound,7.843,1 + y + y^11,1 + y^16 + y^35,2568,2568,all k
+6,Z1xZ105,1,105,210,4,20,optimum_upper_bound,7.619,1 + y + y^5,1 + y^13 + y^41,2238,2238,all k
+6,Z1xZ105,1,105,210,6,18,certified_optimal,9.257,1 + y + y^3,1 + y^9 + y^83,1054,1054,all k
+6,Z1xZ105,1,105,210,8,16,certified_optimal,9.752,1 + y + y^4,1 + y^6 + y^28,369,369,all k
+6,Z1xZ105,1,105,210,10,16,certified_optimal,12.19,1 + y + y^5,1 + y^11 + y^34,76,76,all k
+6,Z1xZ105,1,105,210,12,10,certified_optimal,5.714,1 + y^3 + y^9,1 + y^7 + y^35,22,22,all k
+6,Z1xZ105,1,105,210,14,12,certified_optimal,9.6,1 + y + y^12,1 + y^16 + y^87,14,14,all k
+6,Z1xZ105,1,105,210,24,4,certified_optimal,1.829,1 + y^7 + y^28,1 + y^15 + y^45,2,2,all k
+6,Z1xZ108,1,108,216,4,20,optimum_upper_bound,7.407,1 + y + y^5,1 + y^11 + y^82,2862,2862,all k
+6,Z2xZ54,2,54,216,4,20,optimum_upper_bound,7.407,1 + y + y^5,1 + y^11 + xy^7,1467,1467,all k
+6,Z2xZ54,2,54,216,8,18,certified_optimal,12.0,1 + y + xy^2,1 + y^13 + xy^44,585,189,all k
+6,Z3xZ36,3,36,216,4,20,optimum_upper_bound,7.407,1 + y + y^11,1 + y^2 + xy^4,5228,5228,all k
+6,Z3xZ36,3,36,216,8,16,certified_optimal,9.481,1 + y + y^5,1 + xy + x^2y^17,1272,584,all k
+6,Z6xZ18,6,18,216,4,20,optimum_upper_bound,7.407,1 + y + x,1 + y^4 + x^5y^10,2295,2295,all k
+6,Z6xZ18,6,18,216,8,16,certified_optimal,9.481,1 + y + x,1 + y^5 + x^3y,1227,521,all k
+6,Z6xZ18,6,18,216,12,12,certified_optimal,8.0,1 + y + x^3y^2,1 + x + x^2y^3,355,54,all k
+6,Z6xZ18,6,18,216,16,6,certified_optimal,2.667,1 + y + x^3y^2,1 + x^2 + x^4y^6,221,29,all k
+6,Z1xZ111,1,111,222,4,20,optimum_upper_bound,7.207,1 + y + y^5,1 + y^7 + y^68,2084,2084,all k
+6,Z1xZ112,1,112,224,6,20,optimum_upper_bound,10.714,1 + y + y^19,1 + y^12 + y^78,1376,1376,all k
+6,Z2xZ56,2,56,224,6,20,optimum_upper_bound,10.714,1 + y + y^17,1 + y^23 + xy^13,912,912,all k
+6,Z2xZ56,2,56,224,12,12,certified_optimal,7.714,1 + y + xy^3,1 + y^6 + y^16,436,56,all k
+6,Z4xZ28,4,28,224,6,18,certified_optimal,8.679,1 + y + xy^3,1 + y^3 + xy^22,560,560,all k
+6,Z4xZ28,4,28,224,12,12,certified_optimal,7.714,1 + y + xy^3,1 + y^6 + x^2y^16,150,28,all k
+6,Z4xZ28,4,28,224,18,6,certified_optimal,2.893,1 + y + xy^3,1 + xy^16 + x^2y^13,1,1,all k
+6,Z4xZ28,4,28,224,24,4,certified_optimal,1.714,1 + y + xy^3,1 + y^2 + x^2y^6,54,3,all k
+6,Z1xZ114,1,114,228,4,22,optimum_upper_bound,8.491,1 + y + y^20,1 + y^5 + y^103,3525,3525,all k
+6,Z1xZ117,1,117,234,4,22,optimum_upper_bound,8.274,1 + y + y^20,1 + y^13 + y^29,2292,2292,all k
+6,Z3xZ39,3,39,234,4,20,optimum_upper_bound,6.838,1 + y + y^5,1 + y^8 + xy^10,4916,4916,all k
+6,Z3xZ39,3,39,234,8,18,certified_optimal,11.077,1 + y + y^5,1 + xy + x^2y^23,396,396,all k
+6,Z1xZ119,1,119,238,6,20,certified_optimal,10.084,1 + y + y^5,1 + y^11 + y^90,1014,1014,all k
+6,Z1xZ120,1,120,240,4,22,optimum_upper_bound,8.067,1 + y + y^8,1 + y^17 + y^58,5824,5824,all k
+6,Z1xZ120,1,120,240,8,18,certified_optimal,10.8,1 + y + y^4,1 + y^9 + y^82,1728,976,all k
+6,Z2xZ60,2,60,240,4,22,optimum_upper_bound,8.067,1 + y + y^14,1 + y^19 + xy^32,3688,3688,all k
+6,Z2xZ60,2,60,240,8,18,certified_optimal,10.8,1 + y + xy^2,1 + y^5 + xy^19,2592,1076,all k
+6,Z2xZ60,2,60,240,16,12,certified_optimal,9.6,1 + y + xy^4,1 + y^4 + y^46,702,52,all k
+6,Z1xZ123,1,123,246,4,22,optimum_upper_bound,7.87,1 + y + y^5,1 + y^14 + y^67,2528,2528,all k
+6,Z1xZ124,1,124,248,10,18,certified_optimal,13.065,1 + y + y^13,1 + y^10 + y^107,330,330,all k
+6,Z2xZ62,2,62,248,10,16,certified_optimal,10.323,1 + y + y^12,1 + y^3 + xy^8,179,179,all k
+6,Z2xZ62,2,62,248,20,10,certified_optimal,8.065,1 + y + xy^12,1 + y^4 + y^48,51,6,all k
+6,Z1xZ126,1,126,252,4,22,optimum_upper_bound,7.683,1 + y + y^5,1 + y^19 + y^98,4917,4917,all k
+6,Z1xZ126,1,126,252,6,22,optimum_upper_bound,11.524,1 + y + y^19,1 + y^12 + y^106,2646,2646,all k
+6,Z1xZ126,1,126,252,10,16,certified_optimal,10.159,1 + y + y^5,1 + y^11 + y^34,162,162,all k
+6,Z1xZ126,1,126,252,12,16,certified_optimal,12.19,1 + y + y^6,1 + y^25 + y^74,655,228,all k
+6,Z1xZ126,1,126,252,16,8,certified_optimal,4.063,1 + y + y^8,1 + y^2 + y^79,18,18,all k
+6,Z3xZ42,3,42,252,4,22,optimum_upper_bound,7.683,1 + y + y^8,1 + y^5 + xy^12,7525,7525,all k
+6,Z3xZ42,3,42,252,6,20,certified_optimal,9.524,1 + y + y^5,1 + y^15 + xy^12,1053,1053,all k
+6,Z3xZ42,3,42,252,8,18,certified_optimal,10.286,1 + y + y^5,1 + x + x^2y^15,1707,678,all k
+6,Z3xZ42,3,42,252,10,16,certified_optimal,10.159,1 + y + y^5,1 + y^10 + xy^9,198,198,all k
+6,Z3xZ42,3,42,252,12,12,certified_optimal,6.857,1 + y + y^5,1 + x + x^2y^7,471,121,all k
+6,Z3xZ42,3,42,252,14,12,certified_optimal,8.0,1 + y + y^5,1 + xy + x^2y^26,24,24,all k
+6,Z3xZ42,3,42,252,20,4,certified_optimal,1.27,1 + y + y^5,1 + x + x^2y^21,57,9,all k
+6,Z1xZ127,1,127,254,14,16,certified_optimal,14.11,1 + y + y^7,1 + y^9 + y^90,42,42,all k
+6,Z1xZ129,1,129,258,4,24,optimum_upper_bound,8.93,1 + y + y^53,1 + y^16 + y^56,3005,3005,all k
+6,Z1xZ132,1,132,264,4,22,optimum_upper_bound,7.333,1 + y + y^5,1 + y^8 + y^79,5904,5904,all k
+6,Z2xZ66,2,66,264,4,24,optimum_upper_bound,8.727,1 + y + y^26,1 + y^4 + xy^14,2940,2940,all k
+6,Z2xZ66,2,66,264,8,20,certified_optimal,12.121,1 + y + xy^2,1 + y^11 + xy^37,1165,372,all k
+6,Z1xZ133,1,133,266,6,22,optimum_upper_bound,10.917,1 + y + y^5,1 + y^33 + y^85,1520,1520,all k
+6,Z1xZ135,1,135,270,4,24,optimum_upper_bound,8.533,1 + y + y^5,1 + y^16 + y^47,3906,3906,all k
+6,Z1xZ135,1,135,270,8,20,certified_optimal,11.852,1 + y + y^4,1 + y^17 + y^53,603,603,all k
+6,Z3xZ45,3,45,270,4,24,optimum_upper_bound,8.533,1 + y + y^5,1 + y^14 + x^2y,7602,7602,all k
+6,Z3xZ45,3,45,270,8,20,certified_optimal,11.852,1 + y + y^4,1 + xy^3 + x^2y^37,2035,2035,all k
+6,Z3xZ45,3,45,270,12,16,certified_optimal,11.378,1 + y + xy^2,1 + y^4 + xy^38,1053,128,all k
+6,Z3xZ45,3,45,270,16,6,certified_optimal,2.133,1 + y + y^4,1 + x + x^2y^15,43,43,all k
+6,Z1xZ138,1,138,276,4,24,optimum_upper_bound,8.348,1 + y + y^5,1 + y^26 + y^88,6015,6015,all k
+6,Z1xZ140,1,140,280,6,22,optimum_upper_bound,10.371,1 + y + y^5,1 + y^6 + y^60,3312,3312,all k
+6,Z2xZ70,2,70,280,6,22,optimum_upper_bound,10.371,1 + y + y^5,1 + y^9 + xy^17,1648,1648,all k
+6,Z2xZ70,2,70,280,12,14,certified_optimal,8.4,1 + y + xy^3,1 + y^8 + y^38,538,100,all k
+6,Z1xZ141,1,141,282,4,24,optimum_upper_bound,8.17,1 + y + y^5,1 + y^16 + y^59,3689,3689,all k
+6,Z1xZ144,1,144,288,4,26,optimum_upper_bound,9.389,1 + y + y^17,1 + y^23 + y^67,6960,6960,all k
+6,Z2xZ72,2,72,288,4,24,optimum_upper_bound,8.0,1 + y + y^5,1 + y^14 + xy^52,5016,5016,all k
+6,Z2xZ72,2,72,288,8,20,certified_optimal,11.111,1 + y + xy^2,1 + y^7 + xy^20,2568,552,all k
+6,Z3xZ48,3,48,288,4,24,optimum_upper_bound,8.0,1 + y + y^5,1 + y^7 + xy^13,11724,11724,all k
+6,Z3xZ48,3,48,288,8,22,optimum_upper_bound,13.444,1 + y + y^8,1 + xy^3 + x^2y^27,3020,1044,all k
+6,Z4xZ36,4,36,288,4,24,optimum_upper_bound,8.0,1 + y + y^5,1 + y^11 + xy,2688,2688,all k
+6,Z4xZ36,4,36,288,8,18,certified_optimal,9.0,1 + y + xy^2,1 + y^5 + x^3y^31,798,144,all k
+6,Z4xZ36,4,36,288,12,18,certified_optimal,13.5,1 + y + xy^2,1 + y^5 + x^3y^25,203,27,all k
+6,Z4xZ36,4,36,288,16,12,certified_optimal,8.0,1 + y + xy^2,1 + y^10 + x^2y^26,318,21,all k
+6,Z6xZ24,6,24,288,4,24,optimum_upper_bound,8.0,1 + y + x,1 + y^10 + x^2y^7,7296,7296,all k
+6,Z6xZ24,6,24,288,8,22,optimum_upper_bound,13.444,1 + y + x,1 + xy^5 + x^4y^21,4500,1324,all k
+6,Z6xZ24,6,24,288,12,16,certified_optimal,10.667,1 + y + x^3y^2,1 + x + x^2y^9,432,144,all k
+6,Z6xZ24,6,24,288,16,8,certified_optimal,3.556,1 + y + x^3y^2,1 + x^2 + x^4y^6,1123,36,all k
+6,Z12xZ12,12,12,288,4,24,optimum_upper_bound,8.0,1 + y + x,1 + x^2y^6 + x^9y^8,3816,3816,all k
+6,Z12xZ12,12,12,288,8,18,certified_optimal,9.0,1 + y + x,1 + y^5 + x^3y,1620,696,all k
+6,Z12xZ12,12,12,288,12,18,certified_optimal,13.5,1 + y + x^3y^2,1 + x + x^2y^9,275,99,all k
+6,Z12xZ12,12,12,288,16,12,certified_optimal,8.0,1 + y + x,1 + x^2y^4 + x^6y^10,623,74,all k
+6,Z12xZ12,12,12,288,20,6,certified_optimal,2.5,1 + y + x^3y^2,1 + xy^2 + x^5y^7,6,6,all k
+6,Z12xZ12,12,12,288,24,6,certified_optimal,3.0,1 + y + x^3y^2,1 + x^2 + x^4y^6,84,6,all k
+6,Z12xZ12,12,12,288,32,2,certified_optimal,0.444,1 + y + x^3y^2,1 + x^4 + x^8,106,3,all k
+6,Z1xZ146,1,146,292,18,8,certified_optimal,3.945,1 + y + y^9,1 + y^2 + y^91,12,12,all k
+6,Z1xZ147,1,147,294,4,26,optimum_upper_bound,9.197,1 + y + y^20,1 + y^44 + y^91,4527,4527,all k
+6,Z1xZ147,1,147,294,6,24,optimum_upper_bound,11.755,1 + y + y^5,1 + y^17 + y^72,2352,2352,all k
+6,Z1xZ147,1,147,294,10,20,certified_optimal,13.605,1 + y + y^5,1 + y^13 + y^116,168,168,all k
+6,Z1xZ147,1,147,294,12,14,certified_optimal,8.0,1 + y^3 + y^15,1 + y^7 + y^56,51,51,all k
+6,Z7xZ21,7,21,294,4,26,optimum_upper_bound,9.197,1 + y + xy^2,1 + y^4 + x^5y^11,2261,2261,all k
+6,Z7xZ21,7,21,294,6,24,optimum_upper_bound,11.755,1 + y + x,1 + y^6 + x^6y^5,3442,3442,all k
+6,Z7xZ21,7,21,294,10,20,certified_optimal,13.605,1 + y + xy^2,1 + xy^5 + x^4y^7,492,492,all k
+6,Z7xZ21,7,21,294,12,14,certified_optimal,8.0,1 + y + y^8,1 + x + x^3y^3,1282,1282,all k
+6,Z7xZ21,7,21,294,16,10,certified_optimal,5.442,1 + y + y^5,1 + xy + x^2y^5,132,132,all k
+6,Z7xZ21,7,21,294,18,10,certified_optimal,6.122,1 + y + y^3,1 + xy + x^3y^17,414,168,all k
+6,Z7xZ21,7,21,294,22,10,certified_optimal,7.483,1 + y + y^5,1 + xy + x^3y^17,28,28,all k
+6,Z7xZ21,7,21,294,24,2,certified_optimal,0.327,1 + y^3 + x,1 + y^7 + y^14,1,1,all k
+6,Z7xZ21,7,21,294,30,4,certified_optimal,1.633,1 + y + y^5,1 + x + x^3,14,14,all k
+6,Z1xZ150,1,150,300,4,26,optimum_upper_bound,9.013,1 + y + y^8,1 + y^25 + y^86,9054,9054,all k
+6,Z1xZ150,1,150,300,8,22,optimum_upper_bound,12.907,1 + y + y^4,1 + y^17 + y^98,2161,1407,all k
+6,Z5xZ30,5,30,300,4,26,optimum_upper_bound,9.013,1 + y + xy^2,1 + y^7 + x^3y^17,3711,3711,all k
+6,Z5xZ30,5,30,300,8,22,optimum_upper_bound,12.907,1 + y + x,1 + y^8 + x^4y^3,4122,3581,all k
+6,Z5xZ30,5,30,300,16,14,certified_optimal,10.453,1 + y + y^4,1 + x + x^3y^5,561,120,all k
+7,Z1xZ9,1,9,18,4,3,certified_optimal,2.0,1 + y + y^2,1 + y + y^3 + y^4,3,3,all k
+7,Z3xZ3,3,3,18,4,3,certified_optimal,2.0,1 + y + x,1 + y + xy + xy^2,6,6,all k
+7,Z3xZ3,3,3,18,8,2,certified_optimal,1.778,1 + y + y^2,1 + y + x + x^2y,3,3,all k
+7,Z1xZ12,1,12,24,4,4,certified_optimal,2.667,1 + y + y^2,1 + y + y^3 + y^7,38,38,all k
+7,Z1xZ12,1,12,24,8,2,certified_optimal,1.333,1 + y^2 + y^4,1 + y + y^6 + y^7,5,3,all k
+7,Z1xZ12,1,12,24,12,2,certified_optimal,2.0,1 + y^4 + y^8,1 + y^3 + y^6 + y^9,1,1,all k
+7,Z2xZ6,2,6,24,4,4,certified_optimal,2.667,1 + y + y^2,1 + y + y^3 + xy,19,19,all k
+7,Z2xZ6,2,6,24,8,3,certified_optimal,3.0,1 + y + xy^2,1 + y + y^3 + xy,19,15,all k
+7,Z2xZ6,2,6,24,12,2,certified_optimal,2.0,1 + y^2 + y^4,1 + y^3 + x + xy^3,1,1,all k
+7,Z1xZ14,1,14,28,6,4,certified_optimal,3.429,1 + y + y^3,1 + y + y^5 + y^9,21,21,all k
+7,Z1xZ15,1,15,30,4,5,certified_optimal,3.333,1 + y + y^2,1 + y + y^3 + y^7,61,61,all k
+7,Z1xZ15,1,15,30,8,4,certified_optimal,4.267,1 + y + y^4,1 + y + y^2 + y^10,19,19,all k
+7,Z1xZ15,1,15,30,12,2,certified_optimal,1.6,1 + y^5 + y^10,1 + y + y^3 + y^7,2,2,all k
+7,Z1xZ18,1,18,36,4,6,certified_optimal,4.0,1 + y + y^2,1 + y + y^3 + y^13,118,118,all k
+7,Z1xZ18,1,18,36,8,3,certified_optimal,2.0,1 + y^2 + y^4,1 + y + y^6 + y^7,8,5,all k
+7,Z1xZ18,1,18,36,12,2,certified_optimal,1.333,1 + y^3 + y^6,1 + y + y^9 + y^10,8,6,all k
+7,Z3xZ6,3,6,36,4,6,certified_optimal,4.0,1 + y + x,1 + y + y^3 + xy^2,199,199,all k
+7,Z3xZ6,3,6,36,8,4,certified_optimal,3.556,1 + y + y^2,1 + y + x + x^2y^4,56,50,all k
+7,Z3xZ6,3,6,36,12,2,certified_optimal,1.333,1 + y + y^2,1 + y^3 + x + xy^3,11,9,all k
+7,Z3xZ6,3,6,36,16,2,certified_optimal,1.778,1 + y^2 + y^4,1 + y^3 + x + xy^3,6,3,all k
+7,Z1xZ21,1,21,42,4,7,certified_optimal,4.667,1 + y + y^2,1 + y + y^3 + y^10,260,260,all k
+7,Z1xZ21,1,21,42,6,7,certified_optimal,7.0,1 + y + y^3,1 + y^2 + y^4 + y^10,97,97,all k
+7,Z1xZ21,1,21,42,10,5,certified_optimal,5.952,1 + y + y^5,1 + y + y^3 + y^13,10,10,all k
+7,Z1xZ21,1,21,42,12,4,certified_optimal,4.571,1 + y^3 + y^9,1 + y + y^8 + y^12,9,9,all k
+7,Z1xZ21,1,21,42,16,2,certified_optimal,1.524,1 + y^7 + y^14,1 + y^3 + y^6 + y^12,2,2,all k
+7,Z1xZ24,1,24,48,4,8,certified_optimal,5.333,1 + y + y^2,1 + y^2 + y^5 + y^15,776,776,all k
+7,Z1xZ24,1,24,48,8,4,certified_optimal,2.667,1 + y^2 + y^4,1 + y + y^6 + y^7,88,50,all k
+7,Z1xZ24,1,24,48,12,4,certified_optimal,4.0,1 + y^4 + y^8,1 + y^3 + y^6 + y^9,4,4,all k
+7,Z1xZ24,1,24,48,16,2,certified_optimal,1.333,1 + y^4 + y^8,1 + y + y^12 + y^13,10,5,all k
+7,Z1xZ24,1,24,48,20,2,certified_optimal,1.667,1 + y^8 + y^16,1 + y^3 + y^12 + y^15,1,1,all k
+7,Z2xZ12,2,12,48,4,8,certified_optimal,5.333,1 + y + y^2,1 + y^2 + y^5 + xy^3,426,426,all k
+7,Z2xZ12,2,12,48,8,6,certified_optimal,6.0,1 + y + xy^2,1 + y + y^3 + xy^7,323,240,all k
+7,Z2xZ12,2,12,48,12,4,certified_optimal,4.0,1 + y^2 + y^4,1 + y^3 + x + xy^9,14,14,all k
+7,Z2xZ12,2,12,48,16,2,certified_optimal,1.333,1 + y^4 + y^8,1 + y + y^6 + xy,44,16,all k
+7,Z2xZ12,2,12,48,20,2,certified_optimal,1.667,1 + y^4 + y^8,1 + y^3 + x + xy^3,2,2,all k
+7,Z1xZ27,1,27,54,4,9,certified_optimal,6.0,1 + y + y^2,1 + y^2 + y^6 + y^20,316,316,all k
+7,Z1xZ27,1,27,54,12,3,certified_optimal,2.0,1 + y^3 + y^6,1 + y + y^9 + y^10,12,9,all k
+7,Z3xZ9,3,9,54,4,8,certified_optimal,4.741,1 + y + x,1 + y + y^3 + xy^8,1126,1126,all k
+7,Z3xZ9,3,9,54,8,6,certified_optimal,5.333,1 + y + y^2,1 + y + x + x^2y^4,243,243,all k
+7,Z3xZ9,3,9,54,12,3,certified_optimal,2.0,1 + y + y^2,1 + y^3 + x + xy^3,78,63,all k
+7,Z3xZ9,3,9,54,16,2,certified_optimal,1.185,1 + x + x^2,1 + y + xy^3 + xy^4,18,18,all k
+7,Z1xZ28,1,28,56,6,8,certified_optimal,6.857,1 + y + y^3,1 + y^3 + y^11 + y^16,350,350,all k
+7,Z1xZ28,1,28,56,12,2,certified_optimal,0.857,1 + y^2 + y^6,1 + y + y^14 + y^15,28,7,all k
+7,Z1xZ28,1,28,56,18,2,certified_optimal,1.286,1 + y^4 + y^12,1 + y^7 + y^14 + y^21,1,1,all k
+7,Z2xZ14,2,14,56,6,8,certified_optimal,6.857,1 + y + y^3,1 + y^3 + y^6 + xy^5,175,175,all k
+7,Z2xZ14,2,14,56,12,7,certified_optimal,10.5,1 + y + xy^3,1 + y^3 + xy^4 + xy^9,126,85,all k
+7,Z2xZ14,2,14,56,18,2,certified_optimal,1.286,1 + y^2 + y^6,1 + y^7 + x + xy^7,1,1,all k
+7,Z1xZ30,1,30,60,4,9,certified_optimal,5.4,1 + y + y^2,1 + y + y^4 + y^12,1620,1620,all k
+7,Z1xZ30,1,30,60,8,8,certified_optimal,8.533,1 + y + y^4,1 + y + y^10 + y^17,512,451,all k
+7,Z1xZ30,1,30,60,12,4,certified_optimal,3.2,1 + y^5 + y^10,1 + y + y^3 + y^7,28,28,all k
+7,Z1xZ30,1,30,60,16,2,certified_optimal,1.067,1 + y^10 + y^20,1 + y + y^7 + y^18,21,2,all k
+7,Z1xZ30,1,30,60,20,2,certified_optimal,1.333,1 + y^5 + y^10,1 + y + y^15 + y^16,12,10,all k
+7,Z1xZ30,1,30,60,24,2,certified_optimal,1.6,1 + y^10 + y^20,1 + y^3 + y^15 + y^18,4,2,all k
+7,Z1xZ31,1,31,62,10,7,certified_optimal,7.903,1 + y + y^12,1 + y + y^2 + y^27,35,35,all k
+7,Z1xZ33,1,33,66,4,10,certified_optimal,6.061,1 + y + y^2,1 + y^2 + y^6 + y^23,1220,1220,all k
+7,Z1xZ35,1,35,70,6,9,certified_optimal,6.943,1 + y + y^3,1 + y + y^6 + y^18,557,557,all k
+7,Z1xZ36,1,36,72,4,11,certified_optimal,6.722,1 + y + y^17,1 + y^2 + y^9 + y^23,2560,2560,all k
+7,Z1xZ36,1,36,72,8,6,certified_optimal,4.0,1 + y^2 + y^4,1 + y + y^6 + y^13,278,160,all k
+7,Z1xZ36,1,36,72,12,6,certified_optimal,6.0,1 + y^4 + y^8,1 + y^3 + y^6 + y^21,154,116,all k
+7,Z1xZ36,1,36,72,16,3,certified_optimal,2.0,1 + y^4 + y^8,1 + y + y^12 + y^13,17,9,all k
+7,Z1xZ36,1,36,72,24,2,certified_optimal,1.333,1 + y^6 + y^12,1 + y + y^18 + y^19,17,6,all k
+7,Z2xZ18,2,18,72,4,10,certified_optimal,5.556,1 + y + y^2,1 + y + xy^3 + xy^7,937,937,all k
+7,Z2xZ18,2,18,72,8,9,certified_optimal,9.0,1 + y + xy^2,1 + y + y^3 + xy^13,704,518,all k
+7,Z2xZ18,2,18,72,12,6,certified_optimal,6.0,1 + y^2 + y^4,1 + y^3 + x + xy^9,94,75,all k
+7,Z2xZ18,2,18,72,24,2,certified_optimal,1.333,1 + y^3 + y^6,1 + y^9 + xy + xy^10,61,30,all k
+7,Z3xZ12,3,12,72,4,10,certified_optimal,5.556,1 + y + x,1 + y + y^3 + x^2y^6,3978,3978,all k
+7,Z3xZ12,3,12,72,8,8,certified_optimal,7.111,1 + y + y^2,1 + y + x + x^2y^4,1101,902,all k
+7,Z3xZ12,3,12,72,12,6,certified_optimal,6.0,1 + y^4 + x,1 + y^3 + y^6 + xy,229,191,all k
+7,Z3xZ12,3,12,72,16,4,certified_optimal,3.556,1 + y^2 + y^4,1 + y^3 + x + xy^9,95,39,all k
+7,Z3xZ12,3,12,72,20,2,certified_optimal,1.111,1 + y^4 + y^8,1 + y + x + x^2y,15,15,all k
+7,Z3xZ12,3,12,72,24,2,certified_optimal,1.333,1 + y^2 + y^4,1 + y^6 + xy + xy^7,20,6,all k
+7,Z3xZ12,3,12,72,28,2,certified_optimal,1.556,1 + y^4 + y^8,1 + y^6 + xy + xy^7,3,3,all k
+7,Z6xZ6,6,6,72,4,10,certified_optimal,5.556,1 + y + x^2,1 + y^3 + xy + x^2,1715,1715,all k
+7,Z6xZ6,6,6,72,8,8,certified_optimal,7.111,1 + y + x,1 + y + x^4y + x^5y^3,1861,1480,all k
+7,Z6xZ6,6,6,72,12,6,certified_optimal,6.0,1 + y + x^3y^2,1 + y + xy + x^2,175,156,all k
+7,Z6xZ6,6,6,72,16,4,certified_optimal,3.556,1 + y + y^2,1 + x + x^3 + x^4y^3,300,192,all k
+7,Z6xZ6,6,6,72,24,2,certified_optimal,1.333,1 + y + y^2,1 + y^3 + x + xy^3,61,21,all k
+7,Z6xZ6,6,6,72,28,2,certified_optimal,1.556,1 + y^2 + y^4,1 + y^3 + x + xy^3,9,9,all k
+7,Z1xZ39,1,39,78,4,11,certified_optimal,6.205,1 + y + y^2,1 + y^3 + y^11 + y^23,2615,2615,all k
+7,Z1xZ42,1,42,84,4,12,certified_optimal,6.857,1 + y + y^5,1 + y^5 + y^15 + y^23,5828,5828,all k
+7,Z1xZ42,1,42,84,6,11,certified_optimal,8.643,1 + y + y^3,1 + y^3 + y^12 + y^34,2347,2347,all k
+7,Z1xZ42,1,42,84,8,7,certified_optimal,4.667,1 + y^2 + y^4,1 + y + y^6 + y^13,620,360,all k
+7,Z1xZ42,1,42,84,10,9,certified_optimal,9.643,1 + y + y^5,1 + y^3 + y^13 + y^22,151,151,all k
+7,Z1xZ42,1,42,84,12,8,certified_optimal,9.143,1 + y^3 + y^9,1 + y + y^12 + y^29,260,163,all k
+7,Z1xZ42,1,42,84,14,6,certified_optimal,6.0,1 + y^2 + y^10,1 + y + y^6 + y^31,15,15,all k
+7,Z1xZ42,1,42,84,16,4,certified_optimal,3.048,1 + y^7 + y^14,1 + y^3 + y^6 + y^12,28,28,all k
+7,Z1xZ42,1,42,84,18,2,certified_optimal,0.857,1 + y^3 + y^9,1 + y + y^21 + y^22,34,13,all k
+7,Z1xZ42,1,42,84,20,2,certified_optimal,0.952,1 + y^14 + y^28,1 + y^3 + y^6 + y^15,16,6,all k
+7,Z1xZ42,1,42,84,24,2,certified_optimal,1.143,1 + y^6 + y^18,1 + y^7 + y^21 + y^28,10,1,all k
+7,Z1xZ42,1,42,84,28,2,certified_optimal,1.333,1 + y^7 + y^14,1 + y + y^21 + y^22,17,15,all k
+7,Z1xZ42,1,42,84,32,2,certified_optimal,1.524,1 + y^14 + y^28,1 + y^3 + y^21 + y^24,5,3,all k
+7,Z1xZ45,1,45,90,4,12,certified_optimal,6.4,1 + y + y^2,1 + y^2 + y^8 + y^27,4055,4055,all k
+7,Z1xZ45,1,45,90,8,11,certified_optimal,10.756,1 + y + y^4,1 + y^5 + y^14 + y^26,744,744,all k
+7,Z1xZ45,1,45,90,12,6,certified_optimal,4.8,1 + y^5 + y^10,1 + y + y^3 + y^22,295,234,all k
+7,Z1xZ45,1,45,90,20,3,certified_optimal,2.0,1 + y^5 + y^10,1 + y + y^15 + y^16,21,18,all k
+7,Z3xZ15,3,15,90,4,12,certified_optimal,6.4,1 + y + x,1 + y + y^3 + x^2y^9,6319,6319,all k
+7,Z3xZ15,3,15,90,8,10,certified_optimal,8.889,1 + y + y^2,1 + y^2 + x + x^2y^11,2407,2407,all k
+7,Z3xZ15,3,15,90,12,9,certified_optimal,10.8,1 + y + xy^2,1 + y^2 + xy^12 + x^2y^11,747,686,all k
+7,Z3xZ15,3,15,90,16,7,certified_optimal,8.711,1 + y + y^4,1 + y^2 + xy^3 + x^2y^13,177,177,all k
+7,Z3xZ15,3,15,90,20,3,certified_optimal,2.0,1 + y^5 + x,1 + y + xy^5 + xy^6,96,90,all k
+7,Z3xZ15,3,15,90,24,2,certified_optimal,1.067,1 + y^5 + y^10,1 + y + x + x^2y,43,24,all k
+7,Z3xZ15,3,15,90,28,2,certified_optimal,1.244,1 + y^5 + y^10,1 + y^3 + x + xy^3,12,12,all k
+7,Z1xZ48,1,48,96,4,13,certified_optimal,7.042,1 + y + y^5,1 + y^3 + y^14 + y^35,12200,12200,all k
+7,Z1xZ48,1,48,96,8,8,certified_optimal,5.333,1 + y^2 + y^4,1 + y + y^6 + y^19,1792,1016,all k
+7,Z1xZ48,1,48,96,12,8,certified_optimal,8.0,1 + y^4 + y^8,1 + y^3 + y^6 + y^21,64,64,all k
+7,Z1xZ48,1,48,96,16,4,certified_optimal,2.667,1 + y^4 + y^8,1 + y + y^12 + y^13,188,100,all k
+7,Z1xZ48,1,48,96,20,4,certified_optimal,3.333,1 + y^8 + y^16,1 + y^3 + y^12 + y^15,8,8,all k
+7,Z1xZ48,1,48,96,32,2,certified_optimal,1.333,1 + y^8 + y^16,1 + y + y^24 + y^25,20,10,all k
+7,Z1xZ48,1,48,96,36,2,certified_optimal,1.5,1 + y^16 + y^32,1 + y^3 + y^24 + y^27,2,2,all k
+7,Z2xZ24,2,24,96,4,13,certified_optimal,7.042,1 + y + y^11,1 + y^3 + y^7 + xy^4,8400,8400,all k
+7,Z2xZ24,2,24,96,8,11,certified_optimal,10.083,1 + y + xy^5,1 + y^3 + y^16 + xy,5986,4272,all k
+7,Z2xZ24,2,24,96,12,8,certified_optimal,8.0,1 + y^2 + y^10,1 + y^3 + x + xy^9,142,142,all k
+7,Z2xZ24,2,24,96,16,4,certified_optimal,2.667,1 + y^4 + y^8,1 + y + y^6 + xy,793,314,all k
+7,Z2xZ24,2,24,96,20,4,certified_optimal,3.333,1 + y^4 + y^8,1 + y^3 + x + xy^15,28,28,all k
+7,Z2xZ24,2,24,96,24,2,certified_optimal,1.0,1 + y^8 + y^16,1 + y^3 + y^6 + xy^9,34,12,all k
+7,Z2xZ24,2,24,96,32,2,certified_optimal,1.333,1 + y^8 + y^16,1 + y + y^12 + xy,86,32,all k
+7,Z2xZ24,2,24,96,36,2,certified_optimal,1.5,1 + y^8 + y^16,1 + y^3 + x + xy^3,4,4,all k
+7,Z4xZ12,4,12,96,4,12,certified_optimal,6.0,1 + y + xy^2,1 + y + y^3 + x^3y^4,3036,3036,all k
+7,Z4xZ12,4,12,96,8,10,certified_optimal,8.333,1 + y + xy^2,1 + y^2 + y^5 + x^3y^6,2303,1625,all k
+7,Z4xZ12,4,12,96,12,9,certified_optimal,10.125,1 + y + xy^2,1 + y + x^2y^9 + x^3y^7,140,140,all k
+7,Z4xZ12,4,12,96,16,6,certified_optimal,6.0,1 + y + xy^2,1 + y^3 + xy^3 + x^3y^6,1612,1095,all k
+7,Z4xZ12,4,12,96,20,6,certified_optimal,7.5,1 + y^2 + x^2y^4,1 + y^3 + x + x^3y^9,12,12,all k
+7,Z4xZ12,4,12,96,28,2,certified_optimal,1.167,1 + y^4 + y^8,1 + y^3 + x + xy^3,16,16,all k
+7,Z1xZ49,1,49,98,6,12,certified_optimal,8.816,1 + y + y^3,1 + y^2 + y^22 + y^33,1611,1611,all k
+7,Z7xZ7,7,7,98,6,12,certified_optimal,8.816,1 + y + x,1 + y^2 + x^2y + x^6y^6,2423,2423,all k
+7,Z7xZ7,7,7,98,12,9,certified_optimal,9.918,1 + y + x,1 + y^2 + x^4y^6 + x^5y^2,890,890,all k
+7,Z7xZ7,7,7,98,18,4,certified_optimal,2.939,1 + y + y^3,1 + y + x + x^3y,189,189,all k
+7,Z7xZ7,7,7,98,24,3,certified_optimal,2.204,1 + y + y^3,1 + x + x^2 + x^4,14,14,all k
+7,Z1xZ51,1,51,102,4,13,certified_optimal,6.627,1 + y + y^2,1 + y^2 + y^6 + y^20,6124,6124,all k
+7,Z1xZ51,1,51,102,16,2,certified_optimal,0.627,1 + y^17 + y^34,1 + y + y^2 + y^23,64,64,all k
+7,Z1xZ51,1,51,102,20,2,certified_optimal,0.784,1 + y^17 + y^34,1 + y + y^6 + y^22,16,16,all k
+7,Z1xZ54,1,54,108,4,14,certified_optimal,7.259,1 + y + y^5,1 + y^6 + y^19 + y^34,9587,9587,all k
+7,Z1xZ54,1,54,108,8,9,certified_optimal,6.0,1 + y^2 + y^4,1 + y + y^6 + y^19,752,436,all k
+7,Z1xZ54,1,54,108,12,6,certified_optimal,4.0,1 + y^3 + y^6,1 + y + y^9 + y^19,451,333,all k
+7,Z1xZ54,1,54,108,24,3,certified_optimal,2.0,1 + y^6 + y^12,1 + y + y^18 + y^19,26,9,all k
+7,Z1xZ54,1,54,108,36,2,certified_optimal,1.333,1 + y^9 + y^18,1 + y + y^27 + y^28,26,18,all k
+7,Z3xZ18,3,18,108,4,14,certified_optimal,7.259,1 + y + xy^2,1 + y^3 + y^10 + x^2y^13,22944,22944,all k
+7,Z3xZ18,3,18,108,8,12,certified_optimal,10.667,1 + y + y^2,1 + y^4 + xy^2 + x^2y^11,6566,5440,all k
+7,Z3xZ18,3,18,108,12,6,certified_optimal,4.0,1 + y + y^2,1 + y^3 + x + xy^6,2736,2178,all k
+7,Z3xZ18,3,18,108,16,6,certified_optimal,5.333,1 + y^2 + y^4,1 + y^3 + x + xy^9,603,360,all k
+7,Z3xZ18,3,18,108,20,2,certified_optimal,0.741,1 + x + x^2,1 + y + xy^3 + x^2y^16,18,18,all k
+7,Z3xZ18,3,18,108,24,3,certified_optimal,2.0,1 + y^2 + y^4,1 + y^6 + xy + xy^7,246,63,all k
+7,Z3xZ18,3,18,108,28,2,certified_optimal,1.037,1 + x + x^2,1 + y + xy^6 + xy^7,18,18,all k
+7,Z3xZ18,3,18,108,36,2,certified_optimal,1.333,1 + x + x^2y^9,1 + y + y^9 + y^10,49,9,all k
+7,Z3xZ18,3,18,108,40,2,certified_optimal,1.481,1 + x + x^2,1 + y + y^9 + y^10,9,9,all k
+7,Z1xZ56,1,56,112,6,14,certified_optimal,10.5,1 + y^2 + y^10,1 + y + y^38 + y^41,6056,6056,all k
+7,Z1xZ56,1,56,112,12,4,certified_optimal,1.714,1 + y^2 + y^6,1 + y + y^14 + y^15,472,122,all k
+7,Z1xZ56,1,56,112,18,4,certified_optimal,2.571,1 + y^4 + y^12,1 + y^7 + y^14 + y^21,4,4,all k
+7,Z1xZ56,1,56,112,24,2,certified_optimal,0.857,1 + y^4 + y^12,1 + y + y^28 + y^29,41,13,all k
+7,Z1xZ56,1,56,112,30,2,certified_optimal,1.071,1 + y^8 + y^24,1 + y^7 + y^28 + y^35,1,1,all k
+7,Z2xZ28,2,28,112,6,13,certified_optimal,9.054,1 + y + y^3,1 + y^8 + xy^6 + xy^25,3522,3522,all k
+7,Z2xZ28,2,28,112,12,10,certified_optimal,10.714,1 + y + xy^3,1 + y^2 + y^5 + xy^22,2115,1344,all k
+7,Z2xZ28,2,28,112,18,4,certified_optimal,2.571,1 + y^2 + y^6,1 + y^7 + x + xy^21,14,14,all k
+7,Z2xZ28,2,28,112,24,4,certified_optimal,3.429,1 + y^4 + y^12,1 + y + y^14 + xy,195,40,all k
+7,Z2xZ28,2,28,112,30,2,certified_optimal,1.071,1 + y^4 + y^12,1 + y^7 + x + xy^7,2,2,all k
+7,Z1xZ57,1,57,114,4,14,certified_optimal,6.877,1 + y + y^2,1 + y^2 + y^11 + y^42,10458,10458,all k
+7,Z1xZ60,1,60,120,4,15,certified_optimal,7.5,1 + y + y^5,1 + y^7 + y^42 + y^52,32024,32024,all k
+7,Z1xZ60,1,60,120,8,13,certified_optimal,11.267,1 + y + y^4,1 + y^5 + y^21 + y^37,10052,8432,all k
+7,Z1xZ60,1,60,120,12,10,certified_optimal,10.0,1 + y^4 + y^20,1 + y^3 + y^6 + y^21,542,542,all k
+7,Z1xZ60,1,60,120,16,5,certified_optimal,3.333,1 + y^4 + y^8,1 + y + y^12 + y^13,737,225,all k
+7,Z1xZ60,1,60,120,20,4,certified_optimal,2.667,1 + y^5 + y^10,1 + y + y^15 + y^16,238,200,all k
+7,Z1xZ60,1,60,120,24,4,certified_optimal,3.2,1 + y^10 + y^20,1 + y^3 + y^15 + y^18,45,17,all k
+7,Z1xZ60,1,60,120,28,2,certified_optimal,0.933,1 + y^20 + y^40,1 + y^3 + y^18 + y^45,2,2,all k
+7,Z1xZ60,1,60,120,32,2,certified_optimal,1.067,1 + y^20 + y^40,1 + y^3 + y^15 + y^48,23,2,all k
+7,Z1xZ60,1,60,120,40,2,certified_optimal,1.333,1 + y^10 + y^20,1 + y + y^30 + y^31,25,10,all k
+7,Z1xZ60,1,60,120,44,2,certified_optimal,1.467,1 + y^20 + y^40,1 + y^3 + y^30 + y^33,2,2,all k
+7,Z2xZ30,2,30,120,4,15,certified_optimal,7.5,1 + y + y^5,1 + y^3 + y^17 + xy^8,11978,11978,all k
+7,Z2xZ30,2,30,120,8,13,certified_optimal,11.267,1 + y + xy^2,1 + y^3 + y^8 + xy^17,12533,9897,all k
+7,Z2xZ30,2,30,120,12,8,certified_optimal,6.4,1 + y^2 + y^10,1 + y^3 + x + xy^9,284,284,all k
+7,Z2xZ30,2,30,120,16,10,certified_optimal,13.333,1 + y + xy^4,1 + y^5 + xy^13 + xy^24,1973,1003,all k
+7,Z2xZ30,2,30,120,20,6,certified_optimal,6.0,1 + y^5 + xy^10,1 + y + xy^7 + xy^18,121,102,all k
+7,Z2xZ30,2,30,120,24,5,certified_optimal,5.0,1 + y^5 + xy^10,1 + y^2 + y^6 + y^14,175,123,all k
+7,Z2xZ30,2,30,120,40,2,certified_optimal,1.333,1 + y^5 + y^10,1 + y^15 + xy + xy^16,91,54,all k
+7,Z2xZ30,2,30,120,44,2,certified_optimal,1.467,1 + y^10 + y^20,1 + y^3 + x + xy^3,6,6,all k
+7,Z1xZ62,1,62,124,10,13,certified_optimal,13.629,1 + y + y^12,1 + y^8 + y^30 + y^47,1145,1145,all k
+7,Z1xZ63,1,63,126,4,15,certified_optimal,7.143,1 + y + y^2,1 + y^2 + y^8 + y^42,13889,13889,all k
+7,Z1xZ63,1,63,126,6,15,certified_optimal,10.714,1 + y + y^3,1 + y^10 + y^26 + y^48,7685,7685,all k
+7,Z1xZ63,1,63,126,10,13,certified_optimal,13.413,1 + y + y^5,1 + y^11 + y^24 + y^47,300,300,all k
+7,Z1xZ63,1,63,126,12,12,certified_optimal,13.714,1 + y + y^6,1 + y^2 + y^23 + y^37,2924,2664,all k
+7,Z1xZ63,1,63,126,16,10,certified_optimal,12.698,1 + y + y^8,1 + y^9 + y^20 + y^50,91,91,all k
+7,Z1xZ63,1,63,126,18,7,certified_optimal,7.0,1 + y^3 + y^15,1 + y + y^9 + y^19,229,132,all k
+7,Z1xZ63,1,63,126,24,2,certified_optimal,0.762,1 + y^21 + y^42,1 + y + y^4 + y^16,30,30,all k
+7,Z1xZ63,1,63,126,28,3,certified_optimal,2.0,1 + y^7 + y^14,1 + y + y^21 + y^22,30,27,all k
+7,Z3xZ21,3,21,126,4,15,certified_optimal,7.143,1 + y + x,1 + y + y^13 + xy^16,25581,25581,all k
+7,Z3xZ21,3,21,126,6,14,certified_optimal,9.333,1 + y + xy^3,1 + y + y^12 + xy^9,3401,3401,all k
+7,Z3xZ21,3,21,126,8,14,certified_optimal,12.444,1 + y + y^8,1 + y^4 + xy + x^2y^12,3894,3894,all k
+7,Z3xZ21,3,21,126,10,12,certified_optimal,11.429,1 + y + xy^3,1 + y^2 + xy^15 + x^2y^5,810,810,all k
+7,Z3xZ21,3,21,126,12,12,certified_optimal,13.714,1 + y + y^3,1 + y^8 + xy^3 + x^2y^3,1763,1503,all k
+7,Z3xZ21,3,21,126,14,9,certified_optimal,9.0,1 + y + y^5,1 + y + xy^2 + x^2y^11,129,129,all k
+7,Z3xZ21,3,21,126,16,9,certified_optimal,10.286,1 + y + y^5,1 + y^3 + xy^2 + x^2y^9,345,345,all k
+7,Z3xZ21,3,21,126,18,7,certified_optimal,7.0,1 + y + y^5,1 + y^3 + xy + xy^13,322,120,all k
+7,Z3xZ21,3,21,126,20,7,certified_optimal,7.778,1 + y + y^5,1 + y^2 + xy^3 + x^2y^17,54,54,all k
+7,Z3xZ21,3,21,126,22,3,certified_optimal,1.571,1 + y + y^5,1 + y^7 + x + xy^7,21,21,all k
+7,Z3xZ21,3,21,126,24,2,certified_optimal,0.762,1 + y^7 + y^14,1 + y^3 + xy + xy^13,36,36,all k
+7,Z3xZ21,3,21,126,28,3,certified_optimal,2.0,1 + y^7 + x,1 + y + xy^7 + xy^8,87,81,all k
+7,Z3xZ21,3,21,126,30,3,certified_optimal,2.143,1 + y^3 + y^9,1 + y^7 + x + xy^7,16,6,all k
+7,Z3xZ21,3,21,126,32,2,certified_optimal,1.016,1 + y^7 + y^14,1 + y + x + x^2y,36,36,all k
+7,Z3xZ21,3,21,126,36,2,certified_optimal,1.143,1 + y^7 + y^14,1 + y^3 + x + xy^3,27,9,all k
+7,Z1xZ66,1,66,132,4,16,certified_optimal,7.758,1 + y + y^5,1 + y^3 + y^29 + y^56,30285,30285,all k
+7,Z1xZ66,1,66,132,8,11,certified_optimal,7.333,1 + y^2 + y^4,1 + y + y^6 + y^25,2875,1655,all k
+7,Z1xZ66,1,66,132,44,2,certified_optimal,1.333,1 + y^11 + y^22,1 + y + y^33 + y^34,27,25,all k
+7,Z1xZ66,1,66,132,48,2,certified_optimal,1.455,1 + y^22 + y^44,1 + y^3 + y^33 + y^36,5,5,all k
+7,Z1xZ69,1,69,138,4,16,certified_optimal,7.42,1 + y + y^2,1 + y^4 + y^12 + y^25,19008,19008,all k
+7,Z1xZ70,1,70,140,6,16,certified_optimal,10.971,1 + y + y^5,1 + y^11 + y^30 + y^43,15552,15552,all k
+7,Z1xZ70,1,70,140,12,5,certified_optimal,2.143,1 + y^2 + y^6,1 + y + y^14 + y^15,768,211,all k
+7,Z1xZ70,1,70,140,30,2,certified_optimal,0.857,1 + y^5 + y^15,1 + y + y^35 + y^36,47,26,all k
+7,Z1xZ70,1,70,140,36,2,certified_optimal,1.029,1 + y^10 + y^30,1 + y^7 + y^35 + y^42,2,2,all k
+7,Z1xZ72,1,72,144,4,17,certified_optimal,8.028,1 + y + y^5,1 + y^3 + y^32 + y^59,47684,47684,all k
+7,Z1xZ72,1,72,144,8,12,certified_optimal,8.0,1 + y^2 + y^4,1 + y + y^18 + y^31,5890,3330,all k
+7,Z1xZ72,1,72,144,12,12,certified_optimal,12.0,1 + y^4 + y^20,1 + y^3 + y^6 + y^21,3098,2322,all k
+7,Z1xZ72,1,72,144,16,6,certified_optimal,4.0,1 + y^4 + y^8,1 + y + y^12 + y^25,596,318,all k
+7,Z1xZ72,1,72,144,20,6,certified_optimal,5.0,1 + y^8 + y^16,1 + y^3 + y^12 + y^15,15,15,all k
+7,Z1xZ72,1,72,144,24,4,certified_optimal,2.667,1 + y^6 + y^12,1 + y + y^18 + y^19,312,108,all k
+7,Z1xZ72,1,72,144,32,3,certified_optimal,2.0,1 + y^8 + y^16,1 + y + y^24 + y^25,35,18,all k
+7,Z1xZ72,1,72,144,48,2,certified_optimal,1.333,1 + y^12 + y^24,1 + y + y^36 + y^37,34,12,all k
+7,Z2xZ36,2,36,144,4,17,certified_optimal,8.028,1 + y + xy^5,1 + y^10 + y^25 + xy^27,26828,26828,all k
+7,Z2xZ36,2,36,144,8,15,certified_optimal,12.5,1 + y + xy^2,1 + y^2 + y^23 + xy^30,17950,12592,all k
+7,Z2xZ36,2,36,144,12,12,certified_optimal,12.0,1 + y^2 + xy^4,1 + y + y^31 + xy^24,2194,1768,all k
+7,Z2xZ36,2,36,144,16,6,certified_optimal,4.0,1 + y^4 + y^8,1 + y + y^6 + xy,2019,681,all k
+7,Z2xZ36,2,36,144,20,6,certified_optimal,5.0,1 + y^4 + y^8,1 + y^3 + x + xy^15,30,30,all k
+7,Z2xZ36,2,36,144,24,4,certified_optimal,2.667,1 + y^3 + y^6,1 + y^9 + xy + xy^10,1152,552,all k
+7,Z2xZ36,2,36,144,48,2,certified_optimal,1.333,1 + y^12 + y^24,1 + y + y^18 + xy,140,36,all k
+7,Z3xZ24,3,24,144,4,17,certified_optimal,8.028,1 + y + x,1 + y^2 + y^11 + x^2y^20,70776,70776,all k
+7,Z3xZ24,3,24,144,8,15,certified_optimal,12.5,1 + y + y^5,1 + y + xy^3 + x^2y^19,19296,15318,all k
+7,Z3xZ24,3,24,144,12,12,certified_optimal,12.0,1 + y^4 + x,1 + y^3 + y^9 + xy^10,4244,3468,all k
+7,Z3xZ24,3,24,144,16,8,certified_optimal,7.111,1 + y^2 + y^4,1 + y^3 + x + xy^9,1944,843,all k
+7,Z3xZ24,3,24,144,20,6,certified_optimal,5.0,1 + y^8 + x,1 + y^3 + y^12 + xy^23,261,261,all k
+7,Z3xZ24,3,24,144,24,4,certified_optimal,2.667,1 + y^2 + y^4,1 + y^6 + xy + xy^7,399,120,all k
+7,Z3xZ24,3,24,144,28,4,certified_optimal,3.111,1 + y^4 + y^8,1 + y^6 + xy + xy^7,30,30,all k
+7,Z3xZ24,3,24,144,32,3,certified_optimal,2.0,1 + y^8 + x,1 + y + xy^8 + xy^9,137,42,all k
+7,Z3xZ24,3,24,144,36,2,certified_optimal,1.0,1 + y^8 + y^16,1 + y + x + x^2y,28,24,all k
+7,Z3xZ24,3,24,144,40,2,certified_optimal,1.111,1 + y^8 + y^16,1 + y^3 + x + xy^3,21,6,all k
+7,Z3xZ24,3,24,144,48,2,certified_optimal,1.333,1 + y^4 + y^8,1 + y^12 + xy + xy^13,31,6,all k
+7,Z3xZ24,3,24,144,52,2,certified_optimal,1.444,1 + y^8 + y^16,1 + y^12 + xy + xy^13,6,6,all k
+7,Z6xZ12,6,12,144,4,16,certified_optimal,7.111,1 + y + x,1 + y + xy^8 + x^4y,37642,37642,all k
+7,Z6xZ12,6,12,144,8,15,certified_optimal,12.5,1 + y + x,1 + y^4 + x^2y^11 + x^5y^6,33643,25364,all k
+7,Z6xZ12,6,12,144,12,12,certified_optimal,12.0,1 + y + x^3y^2,1 + y^2 + x + x^2y^5,3710,3284,all k
+7,Z6xZ12,6,12,144,16,8,certified_optimal,7.111,1 + y + y^5,1 + x + x^3 + x^4y^3,7674,4002,all k
+7,Z6xZ12,6,12,144,20,6,certified_optimal,5.0,1 + y^4 + x^2,1 + y^3 + xy^2 + x^3y^9,252,252,all k
+7,Z6xZ12,6,12,144,24,4,certified_optimal,2.667,1 + y + y^2,1 + y^3 + x + xy^3,1563,702,all k
+7,Z6xZ12,6,12,144,28,4,certified_optimal,3.111,1 + y^2 + y^4,1 + y^3 + x + xy^3,96,96,all k
+7,Z6xZ12,6,12,144,32,2,certified_optimal,0.889,1 + y^4 + y^8,1 + y^3 + x + xy^9,480,60,all k
+7,Z6xZ12,6,12,144,36,2,certified_optimal,1.0,1 + y^4 + y^8,1 + y^3 + x + xy^3,26,12,all k
+7,Z6xZ12,6,12,144,48,2,certified_optimal,1.333,1 + y^4 + y^8,1 + y^6 + xy + x^4y,128,24,all k
+7,Z6xZ12,6,12,144,52,2,certified_optimal,1.444,1 + y^4 + y^8,1 + xy + x^3 + x^4y,12,12,all k
+7,Z1xZ73,1,73,146,18,9,certified_optimal,9.986,1 + y + y^9,1 + y^2 + y^14 + y^50,30,30,all k
+7,Z1xZ75,1,75,150,4,17,certified_optimal,7.707,1 + y + y^5,1 + y + y^16 + y^36,35781,35781,all k
+7,Z1xZ75,1,75,150,8,16,certified_optimal,13.653,1 + y + y^12,1 + y^6 + y^44 + y^61,7548,7548,all k
+7,Z1xZ75,1,75,150,12,10,certified_optimal,8.0,1 + y^5 + y^10,1 + y + y^3 + y^22,750,750,all k
+7,Z1xZ75,1,75,150,20,5,certified_optimal,3.333,1 + y^5 + y^10,1 + y + y^15 + y^16,421,360,all k
+7,Z5xZ15,5,15,150,4,17,certified_optimal,7.707,1 + y + xy^2,1 + y^2 + xy^8 + x^4y^3,13776,13776,all k
+7,Z5xZ15,5,15,150,8,15,certified_optimal,12.0,1 + y + x,1 + y + x^2y^9 + x^3y^14,13271,13271,all k
+7,Z5xZ15,5,15,150,12,10,certified_optimal,8.0,1 + y + y^2,1 + x + x^2y + x^4y^4,1460,1460,all k
+7,Z5xZ15,5,15,150,16,8,certified_optimal,6.827,1 + y + y^4,1 + y + x + x^4y^3,1960,1960,all k
+7,Z5xZ15,5,15,150,20,5,certified_optimal,3.333,1 + y + y^2,1 + y^3 + x + xy^3,876,720,all k
+7,Z5xZ15,5,15,150,24,5,certified_optimal,4.0,1 + y + y^4,1 + x + x^2y^5 + x^4y^5,170,170,all k
+7,Z5xZ15,5,15,150,28,2,certified_optimal,0.747,1 + y^5 + y^10,1 + y + x + x^2y,240,240,all k
+7,Z5xZ15,5,15,150,36,2,certified_optimal,0.96,1 + y^5 + y^10,1 + y^3 + x + xy^3,60,60,all k
+7,Z1xZ77,1,77,154,6,17,certified_optimal,11.26,1 + y + y^3,1 + y^6 + y^19 + y^52,10929,10929,all k
+7,Z1xZ78,1,78,156,4,18,optimum_upper_bound,8.308,1 + y + y^5,1 + y^2 + y^36 + y^53,58886,58886,all k
+7,Z1xZ78,1,78,156,8,13,certified_optimal,8.667,1 + y^2 + y^4,1 + y + y^12 + y^31,6134,3519,all k
+7,Z1xZ78,1,78,156,52,2,certified_optimal,1.333,1 + y^13 + y^26,1 + y + y^39 + y^40,32,30,all k
+7,Z1xZ78,1,78,156,56,2,certified_optimal,1.436,1 + y^26 + y^52,1 + y^3 + y^39 + y^42,6,6,all k
+7,Z1xZ81,1,81,162,4,18,certified_optimal,8.0,1 + y + y^2,1 + y^4 + y^16 + y^60,26065,26065,all k
+7,Z1xZ81,1,81,162,12,9,certified_optimal,6.0,1 + y^3 + y^6,1 + y + y^9 + y^28,1180,864,all k
+7,Z1xZ81,1,81,162,36,3,certified_optimal,2.0,1 + y^9 + y^18,1 + y + y^27 + y^28,39,27,all k
+7,Z3xZ27,3,27,162,4,18,optimum_upper_bound,8.0,1 + y + y^5,1 + y + xy^2 + xy^7,71097,71097,all k
+7,Z3xZ27,3,27,162,8,17,certified_optimal,14.272,1 + y + y^5,1 + y^13 + xy^3 + x^2y^25,13122,13122,all k
+7,Z3xZ27,3,27,162,12,9,certified_optimal,6.0,1 + y + y^2,1 + y^3 + x + xy^9,7438,5562,all k
+7,Z3xZ27,3,27,162,16,6,certified_optimal,3.556,1 + x + x^2y^9,1 + y + xy^3 + xy^4,1458,1458,all k
+7,Z3xZ27,3,27,162,36,3,certified_optimal,2.0,1 + y^9 + x,1 + y + xy^9 + xy^10,306,189,all k
+7,Z3xZ27,3,27,162,40,2,certified_optimal,0.988,1 + x + x^2,1 + y + xy^9 + xy^10,54,54,all k
+7,Z9xZ9,9,9,162,4,18,optimum_upper_bound,8.0,1 + y + x,1 + y^3 + x^2y^4 + x^6y^8,23717,23717,all k
+7,Z9xZ9,9,9,162,8,16,certified_optimal,12.642,1 + y + x^3y^2,1 + y^4 + x + x^8y^7,4374,4374,all k
+7,Z9xZ9,9,9,162,12,9,certified_optimal,6.0,1 + y + x^3,1 + y^3 + x + x^4y,7609,5967,all k
+7,Z9xZ9,9,9,162,16,6,certified_optimal,3.556,1 + y + y^2,1 + x + x^3y + x^4y,486,486,all k
+7,Z9xZ9,9,9,162,24,2,certified_optimal,0.593,1 + y^3 + y^6,1 + y + x + x^8y,648,243,all k
+7,Z9xZ9,9,9,162,36,3,certified_optimal,2.0,1 + y + y^2,1 + y^3 + x + xy^3,135,27,all k
+7,Z1xZ84,1,84,168,4,19,optimum_upper_bound,8.595,1 + y + y^8,1 + y^10 + y^27 + y^49,109712,109712,all k
+7,Z1xZ84,1,84,168,6,18,optimum_upper_bound,11.571,1 + y + y^5,1 + y^8 + y^52 + y^69,44558,44558,all k
+7,Z1xZ84,1,84,168,8,14,certified_optimal,9.333,1 + y^2 + y^4,1 + y^5 + y^12 + y^59,13344,7516,all k
+7,Z1xZ84,1,84,168,10,16,certified_optimal,15.238,1 + y + y^5,1 + y^3 + y^22 + y^55,2490,2490,all k
+7,Z1xZ84,1,84,168,12,15,certified_optimal,16.071,1 + y^3 + y^15,1 + y + y^14 + y^52,5742,3395,all k
+7,Z1xZ84,1,84,168,14,12,certified_optimal,12.0,1 + y^2 + y^10,1 + y + y^6 + y^31,180,180,all k
+7,Z1xZ84,1,84,168,16,8,certified_optimal,6.095,1 + y^7 + y^14,1 + y^3 + y^6 + y^36,1766,1146,all k
+7,Z1xZ84,1,84,168,18,10,certified_optimal,10.714,1 + y^4 + y^20,1 + y^3 + y^6 + y^57,621,271,all k
+7,Z1xZ84,1,84,168,20,4,certified_optimal,1.905,1 + y^14 + y^28,1 + y^3 + y^6 + y^15,240,89,all k
+7,Z1xZ84,1,84,168,22,7,certified_optimal,6.417,1 + y^4 + y^20,1 + y + y^13 + y^24,28,28,all k
+7,Z1xZ84,1,84,168,24,4,certified_optimal,2.286,1 + y^6 + y^18,1 + y^7 + y^21 + y^28,336,76,all k
+7,Z1xZ84,1,84,168,26,2,certified_optimal,0.619,1 + y^4 + y^20,1 + y^7 + y^42 + y^49,1,1,all k
+7,Z1xZ84,1,84,168,28,4,certified_optimal,2.667,1 + y^7 + y^14,1 + y + y^21 + y^22,372,319,all k
+7,Z1xZ84,1,84,168,30,4,certified_optimal,2.857,1 + y^12 + y^36,1 + y^7 + y^21 + y^70,2,2,all k
+7,Z1xZ84,1,84,168,32,4,certified_optimal,3.048,1 + y^14 + y^28,1 + y^3 + y^21 + y^24,46,18,all k
+7,Z1xZ84,1,84,168,36,3,certified_optimal,1.929,1 + y^12 + y^36,1 + y^7 + y^28 + y^63,58,17,all k
+7,Z1xZ84,1,84,168,40,2,certified_optimal,0.952,1 + y^28 + y^56,1 + y^3 + y^24 + y^63,19,3,all k
+7,Z1xZ84,1,84,168,42,2,certified_optimal,1.0,1 + y^12 + y^36,1 + y^7 + y^42 + y^49,1,1,all k
+7,Z1xZ84,1,84,168,56,2,certified_optimal,1.333,1 + y^14 + y^28,1 + y + y^42 + y^43,35,15,all k
+7,Z1xZ84,1,84,168,60,2,certified_optimal,1.429,1 + y^28 + y^56,1 + y^3 + y^42 + y^45,3,3,all k
+7,Z2xZ42,2,42,168,4,19,optimum_upper_bound,8.595,1 + y + y^11,1 + y^7 + y^16 + xy^18,41914,41914,all k
+7,Z2xZ42,2,42,168,6,18,optimum_upper_bound,11.571,1 + y + y^10,1 + y^2 + y^36 + xy^12,18087,18087,all k
+7,Z2xZ42,2,42,168,8,17,certified_optimal,13.762,1 + y + xy^2,1 + y^3 + y^35 + xy^20,35500,25800,all k
+7,Z2xZ42,2,42,168,10,15,certified_optimal,13.393,1 + y + xy^5,1 + y^3 + y^22 + xy^34,1011,1011,all k
+7,Z2xZ42,2,42,168,12,15,certified_optimal,16.071,1 + y + xy^3,1 + y^3 + y^12 + xy^34,12030,8133,all k
+7,Z2xZ42,2,42,168,14,14,certified_optimal,16.333,1 + y + xy^5,1 + y^2 + y^15 + xy^32,284,284,all k
+7,Z2xZ42,2,42,168,16,13,certified_optimal,16.095,1 + y + xy^5,1 + y^6 + y^17 + xy^8,1596,256,all k
+7,Z2xZ42,2,42,168,18,6,certified_optimal,3.857,1 + y^2 + y^6,1 + y^7 + x + xy^21,330,155,all k
+7,Z2xZ42,2,42,168,20,10,certified_optimal,11.905,1 + y^2 + y^10,1 + y^3 + y^6 + xy^15,884,611,all k
+7,Z2xZ42,2,42,168,24,9,certified_optimal,11.571,1 + y^2 + y^10,1 + y^3 + xy^6 + xy^15,883,441,all k
+7,Z2xZ42,2,42,168,26,2,certified_optimal,0.619,1 + y^2 + y^10,1 + y^7 + x + xy^7,3,3,all k
+7,Z2xZ42,2,42,168,28,4,certified_optimal,2.667,1 + y^7 + y^14,1 + y + y^21 + xy,208,144,all k
+7,Z2xZ42,2,42,168,30,2,certified_optimal,0.714,1 + y^2 + y^10,1 + y^21 + x + xy^21,1,1,all k
+7,Z2xZ42,2,42,168,32,4,certified_optimal,3.048,1 + y^7 + y^14,1 + y^3 + x + xy^24,180,128,all k
+7,Z2xZ42,2,42,168,36,4,certified_optimal,3.429,1 + y^6 + y^18,1 + y + y^21 + xy,230,79,all k
+7,Z2xZ42,2,42,168,42,2,certified_optimal,1.0,1 + y^6 + y^18,1 + y^7 + x + xy^7,3,3,all k
+7,Z2xZ42,2,42,168,56,2,certified_optimal,1.333,1 + y^7 + y^14,1 + y^21 + xy + xy^22,127,81,all k
+7,Z2xZ42,2,42,168,60,2,certified_optimal,1.429,1 + y^14 + y^28,1 + y^3 + x + xy^3,9,9,all k
+7,Z1xZ85,1,85,170,16,13,certified_optimal,15.906,1 + y + y^16,1 + y^2 + y^40 + y^75,92,92,all k
+7,Z1xZ87,1,87,174,4,19,optimum_upper_bound,8.299,1 + y + y^5,1 + y + y^15 + y^67,45521,45521,all k
+7,Z1xZ90,1,90,180,4,20,optimum_upper_bound,8.889,1 + y + y^29,1 + y^5 + y^14 + y^51,111342,111342,all k
+7,Z1xZ90,1,90,180,8,18,certified_optimal,14.4,1 + y + y^4,1 + y^8 + y^36 + y^78,28980,24925,all k
+7,Z1xZ90,1,90,180,12,12,certified_optimal,9.6,1 + y^5 + y^10,1 + y + y^3 + y^67,7338,5718,all k
+7,Z1xZ90,1,90,180,16,6,certified_optimal,3.2,1 + y^10 + y^20,1 + y + y^7 + y^18,844,100,all k
+7,Z1xZ90,1,90,180,20,6,certified_optimal,4.0,1 + y^5 + y^10,1 + y + y^15 + y^31,754,636,all k
+7,Z1xZ90,1,90,180,24,6,certified_optimal,4.8,1 + y^10 + y^20,1 + y^3 + y^15 + y^18,1001,255,all k
+7,Z1xZ90,1,90,180,40,3,certified_optimal,2.0,1 + y^10 + y^20,1 + y + y^30 + y^31,44,18,all k
+7,Z1xZ90,1,90,180,60,2,certified_optimal,1.333,1 + y^15 + y^30,1 + y + y^45 + y^46,42,24,all k
+7,Z3xZ30,3,30,180,4,19,optimum_upper_bound,8.022,1 + y + y^2,1 + y^12 + xy^11 + x^2y^17,137011,137011,all k
+7,Z3xZ30,3,30,180,8,18,certified_optimal,14.4,1 + y + y^5,1 + y^8 + xy^5 + x^2y^9,61961,55642,all k
+7,Z3xZ30,3,30,180,12,16,certified_optimal,17.067,1 + y + xy^3,1 + y^8 + xy^13 + x^2y^22,15177,13557,all k
+7,Z3xZ30,3,30,180,16,14,certified_optimal,17.422,1 + y^2 + xy^4,1 + y^6 + xy^9 + x^2y^21,6192,3785,all k
+7,Z3xZ30,3,30,180,20,6,certified_optimal,4.0,1 + y^5 + x,1 + y + y^15 + xy^6,2109,1910,all k
+7,Z3xZ30,3,30,180,24,6,certified_optimal,4.8,1 + y^10 + x,1 + y^3 + y^15 + xy^28,1936,738,all k
+7,Z3xZ30,3,30,180,28,4,certified_optimal,2.489,1 + y^5 + y^10,1 + y^3 + x + xy^18,168,168,all k
+7,Z3xZ30,3,30,180,32,2,certified_optimal,0.711,1 + y^2 + y^8,1 + y^15 + x + xy^15,198,21,all k
+7,Z3xZ30,3,30,180,40,3,certified_optimal,2.0,1 + y^10 + x,1 + y + xy^10 + xy^11,200,54,all k
+7,Z3xZ30,3,30,180,44,2,certified_optimal,0.978,1 + y^10 + y^20,1 + y + x + x^2y,24,24,all k
+7,Z3xZ30,3,30,180,48,2,certified_optimal,1.067,1 + y^10 + y^20,1 + y^3 + x + xy^3,51,6,all k
+7,Z3xZ30,3,30,180,60,2,certified_optimal,1.333,1 + y^5 + y^10,1 + y^15 + xy + xy^16,33,12,all k
+7,Z3xZ30,3,30,180,64,2,certified_optimal,1.422,1 + y^10 + y^20,1 + y^15 + xy + xy^16,12,12,all k
+7,Z1xZ91,1,91,182,6,19,optimum_upper_bound,11.901,1 + y + y^3,1 + y^8 + y^33 + y^72,25591,25591,all k
+7,Z1xZ91,1,91,182,24,4,certified_optimal,2.11,1 + y^13 + y^39,1 + y + y^18 + y^76,12,12,all k
+7,Z1xZ93,1,93,186,4,20,optimum_upper_bound,8.602,1 + y + y^5,1 + y^6 + y^19 + y^58,63450,63450,all k
+7,Z1xZ93,1,93,186,10,17,certified_optimal,15.538,1 + y + y^12,1 + y^2 + y^37 + y^51,4655,4655,all k
+7,Z1xZ93,1,93,186,14,15,certified_optimal,16.935,1 + y + y^14,1 + y^2 + y^11 + y^60,260,260,all k
+7,Z1xZ93,1,93,186,20,12,certified_optimal,15.484,1 + y^3 + y^36,1 + y^16 + y^47 + y^69,105,105,all k
+7,Z1xZ93,1,93,186,24,2,certified_optimal,0.516,1 + y^31 + y^62,1 + y^3 + y^6 + y^18,210,210,all k
+7,Z1xZ96,1,96,192,8,16,certified_optimal,10.667,1 + y^2 + y^10,1 + y + y^7 + y^36,27760,15560,k>=6
+7,Z1xZ96,1,96,192,12,16,certified_optimal,16.0,1 + y^4 + y^20,1 + y^3 + y^9 + y^42,1024,1024,k>=6
+7,Z1xZ96,1,96,192,16,8,certified_optimal,5.333,1 + y^4 + y^8,1 + y + y^12 + y^37,3824,2032,k>=6
+7,Z1xZ96,1,96,192,20,8,certified_optimal,6.667,1 + y^8 + y^16,1 + y^3 + y^12 + y^39,128,128,k>=6
+7,Z1xZ96,1,96,192,32,4,certified_optimal,2.667,1 + y^8 + y^16,1 + y + y^24 + y^25,388,200,k>=6
+7,Z1xZ96,1,96,192,36,4,certified_optimal,3.0,1 + y^16 + y^32,1 + y^3 + y^24 + y^27,16,16,k>=6
+7,Z1xZ96,1,96,192,64,2,certified_optimal,1.333,1 + y^16 + y^32,1 + y + y^48 + y^49,40,20,k>=6
+7,Z1xZ96,1,96,192,68,2,certified_optimal,1.417,1 + y^32 + y^64,1 + y^3 + y^48 + y^51,4,4,k>=6
+7,Z2xZ48,2,48,192,8,19,optimum_upper_bound,15.042,1 + y + xy^5,1 + y^2 + xy^30 + xy^47,100448,70696,k>=6
+7,Z2xZ48,2,48,192,12,16,certified_optimal,16.0,1 + y^2 + xy^4,1 + y + y^31 + xy^36,2280,2280,k>=6
+7,Z2xZ48,2,48,192,16,8,certified_optimal,5.333,1 + y^4 + y^8,1 + y + y^6 + xy^7,14906,5832,k>=6
+7,Z2xZ48,2,48,192,20,8,certified_optimal,6.667,1 + y^4 + y^8,1 + y^3 + xy^6 + xy^21,348,348,k>=6
+7,Z2xZ48,2,48,192,24,4,certified_optimal,2.0,1 + y^8 + y^16,1 + y^3 + y^6 + xy^9,462,192,k>=6
+7,Z2xZ48,2,48,192,32,4,certified_optimal,2.667,1 + y^8 + y^16,1 + y + y^12 + xy,1621,628,k>=6
+7,Z2xZ48,2,48,192,36,4,certified_optimal,3.0,1 + y^8 + y^16,1 + y^3 + x + xy^27,56,56,k>=6
+7,Z2xZ48,2,48,192,40,2,certified_optimal,0.833,1 + y^16 + y^32,1 + y^3 + y^12 + xy^15,68,24,k>=6
+7,Z2xZ48,2,48,192,64,2,certified_optimal,1.333,1 + y^16 + y^32,1 + y + y^24 + xy,170,64,k>=6
+7,Z2xZ48,2,48,192,68,2,certified_optimal,1.417,1 + y^16 + y^32,1 + y^3 + x + xy^3,8,8,k>=6
+7,Z4xZ24,4,24,192,8,18,certified_optimal,13.5,1 + y + xy^2,1 + y^2 + y^9 + x^3y^5,52950,36194,k>=6
+7,Z4xZ24,4,24,192,12,17,certified_optimal,18.062,1 + y + xy^2,1 + y^2 + y^17 + x^3y^12,2352,2352,k>=6
+7,Z4xZ24,4,24,192,16,12,certified_optimal,12.0,1 + y + xy^2,1 + y^3 + xy^3 + x^3y^18,29391,18324,k>=6
+7,Z4xZ24,4,24,192,20,10,certified_optimal,10.417,1 + y^2 + x^2y^4,1 + y^3 + x + x^3y^9,408,408,k>=6
+7,Z4xZ24,4,24,192,24,6,certified_optimal,4.5,1 + y^4 + x^2y^8,1 + y + y^6 + xy^7,824,352,k>=6
+7,Z4xZ24,4,24,192,28,4,certified_optimal,2.333,1 + y^4 + y^8,1 + y^3 + x + xy^3,128,128,k>=6
+7,Z4xZ24,4,24,192,32,4,certified_optimal,2.667,1 + y^8 + xy^4,1 + y + xy^12 + xy^13,4118,1360,k>=6
+7,Z4xZ24,4,24,192,36,4,certified_optimal,3.0,1 + y^8 + x^2y^4,1 + y^3 + xy^6 + xy^9,16,16,k>=6
+7,Z4xZ24,4,24,192,44,2,certified_optimal,0.917,1 + y^8 + y^16,1 + y^3 + x + xy^3,64,64,k>=6
+7,Z1xZ98,1,98,196,6,20,optimum_upper_bound,12.245,1 + y + y^5,1 + y^3 + y^22 + y^55,43743,43743,k>=6
+7,Z1xZ98,1,98,196,12,7,certified_optimal,3.0,1 + y^2 + y^6,1 + y + y^14 + y^29,2277,666,k>=6
+7,Z1xZ98,1,98,196,42,2,certified_optimal,0.857,1 + y^7 + y^21,1 + y + y^49 + y^50,63,42,k>=6
+7,Z7xZ14,7,14,196,6,20,optimum_upper_bound,12.245,1 + y + x,1 + y^3 + y^9 + x^2y^5,40497,40497,k>=6
+7,Z7xZ14,7,14,196,12,17,certified_optimal,17.694,1 + y + x,1 + y^5 + x^4y^11 + x^5,15923,13500,k>=6
+7,Z7xZ14,7,14,196,18,8,certified_optimal,5.878,1 + y + y^3,1 + y + x + x^3y^8,3468,3468,k>=6
+7,Z7xZ14,7,14,196,24,6,certified_optimal,4.408,1 + y + y^3,1 + x + x^2 + x^4y^7,1247,357,k>=6
+7,Z7xZ14,7,14,196,30,4,certified_optimal,2.449,1 + y^2 + y^6,1 + x + x^2y^7 + x^4y^7,42,42,k>=6
+7,Z7xZ14,7,14,196,42,2,certified_optimal,0.857,1 + y + y^3,1 + y^7 + x + xy^7,42,21,k>=6
+7,Z7xZ14,7,14,196,48,2,certified_optimal,0.98,1 + y^2 + y^6,1 + y^7 + x + xy^7,35,21,k>=6
+7,Z1xZ99,1,99,198,12,11,certified_optimal,7.333,1 + y^3 + y^6,1 + y + y^9 + y^37,4520,3300,k>=6
+7,Z1xZ99,1,99,198,44,3,certified_optimal,2.0,1 + y^11 + y^22,1 + y + y^33 + y^34,48,45,k>=6
+7,Z3xZ33,3,33,198,8,19,optimum_upper_bound,14.586,1 + y + y^5,1 + y^2 + xy^3 + x^2y^26,15909,15909,k>=6
+7,Z3xZ33,3,33,198,12,11,certified_optimal,7.333,1 + y + y^2,1 + y^3 + x + xy^12,4505,3285,k>=6
+7,Z3xZ33,3,33,198,44,3,certified_optimal,2.0,1 + y^11 + x,1 + y + xy^11 + xy^12,111,105,k>=6
+7,Z3xZ33,3,33,198,48,2,certified_optimal,0.97,1 + y^11 + y^22,1 + y + x + x^2y,60,60,k>=6
+7,Z3xZ33,3,33,198,52,2,certified_optimal,1.051,1 + y^11 + y^22,1 + y^3 + x + xy^3,15,15,k>=6
+7,Z1xZ102,1,102,204,8,17,certified_optimal,11.333,1 + y^2 + y^10,1 + y + y^12 + y^43,14280,8156,k>=6
+7,Z1xZ102,1,102,204,16,4,certified_optimal,1.255,1 + y^17 + y^34,1 + y + y^2 + y^23,960,960,k>=6
+7,Z1xZ102,1,102,204,20,4,certified_optimal,1.569,1 + y^17 + y^34,1 + y + y^6 + y^22,224,224,k>=6
+7,Z1xZ102,1,102,204,24,2,certified_optimal,0.471,1 + y^34 + y^68,1 + y + y^6 + y^73,16,16,k>=6
+7,Z1xZ102,1,102,204,68,2,certified_optimal,1.333,1 + y^17 + y^34,1 + y + y^51 + y^52,42,40,k>=6
+7,Z1xZ102,1,102,204,72,2,certified_optimal,1.412,1 + y^34 + y^68,1 + y^3 + y^51 + y^54,8,8,k>=6
+7,Z1xZ105,1,105,210,10,19,optimum_upper_bound,17.19,1 + y + y^17,1 + y^3 + y^11 + y^65,4189,4189,k>=10
+7,Z1xZ105,1,105,210,12,18,certified_optimal,18.514,1 + y^3 + y^15,1 + y + y^50 + y^66,5914,5914,k>=10
+7,Z1xZ105,1,105,210,14,16,certified_optimal,17.067,1 + y + y^12,1 + y^2 + y^34 + y^89,881,881,k>=10
+7,Z1xZ105,1,105,210,16,10,certified_optimal,7.619,1 + y^7 + y^14,1 + y^3 + y^6 + y^36,724,724,k>=10
+7,Z1xZ105,1,105,210,18,10,certified_optimal,8.571,1 + y^5 + y^25,1 + y + y^7 + y^78,1059,502,k>=10
+7,Z1xZ105,1,105,210,20,7,certified_optimal,4.667,1 + y^5 + y^10,1 + y + y^15 + y^31,1784,1524,k>=10
+7,Z1xZ105,1,105,210,24,8,certified_optimal,7.314,1 + y^7 + y^28,1 + y + y^31 + y^42,126,126,k>=10
+7,Z1xZ105,1,105,210,26,7,certified_optimal,6.067,1 + y^5 + y^25,1 + y + y^15 + y^91,54,54,k>=10
+7,Z1xZ105,1,105,210,28,5,certified_optimal,3.333,1 + y^7 + y^14,1 + y + y^21 + y^22,607,546,k>=10
+7,Z1xZ105,1,105,210,30,4,certified_optimal,2.286,1 + y^15 + y^45,1 + y^7 + y^14 + y^49,219,122,k>=10
+7,Z1xZ105,1,105,210,32,3,certified_optimal,1.371,1 + y^7 + y^28,1 + y^15 + y^30 + y^60,26,26,k>=10
+7,Z1xZ105,1,105,210,34,3,certified_optimal,1.457,1 + y^5 + y^25,1 + y + y^36 + y^70,14,14,k>=10
+7,Z1xZ105,1,105,210,36,2,certified_optimal,0.686,1 + y^35 + y^70,1 + y + y^22 + y^63,12,12,k>=10
+7,Z1xZ105,1,105,210,42,4,certified_optimal,3.2,1 + y^15 + y^45,1 + y^7 + y^21 + y^49,4,4,k>=10
+7,Z1xZ105,1,105,210,44,2,certified_optimal,0.838,1 + y^35 + y^70,1 + y^3 + y^45 + y^63,6,6,k>=10
+7,Z1xZ108,1,108,216,8,19,optimum_upper_bound,13.37,1 + y^2 + y^28,1 + y^5 + y^42 + y^65,22059,12472,k>=6
+7,Z1xZ108,1,108,216,12,18,certified_optimal,18.0,1 + y^4 + y^20,1 + y^3 + y^30 + y^93,9914,7354,k>=6
+7,Z1xZ108,1,108,216,16,9,certified_optimal,6.0,1 + y^4 + y^8,1 + y + y^12 + y^37,1616,864,k>=6
+7,Z1xZ108,1,108,216,24,6,certified_optimal,4.0,1 + y^6 + y^12,1 + y + y^18 + y^37,944,333,k>=6
+7,Z1xZ108,1,108,216,36,4,certified_optimal,2.667,1 + y^9 + y^18,1 + y + y^27 + y^28,478,324,k>=6
+7,Z1xZ108,1,108,216,48,3,certified_optimal,2.0,1 + y^12 + y^24,1 + y + y^36 + y^37,53,18,k>=6
+7,Z1xZ108,1,108,216,72,2,certified_optimal,1.333,1 + y^18 + y^36,1 + y + y^54 + y^55,53,18,k>=6
+7,Z2xZ54,2,54,216,12,14,certified_optimal,10.889,1 + y^2 + y^10,1 + y^3 + xy^6 + xy^39,4159,3222,k>=10
+7,Z2xZ54,2,54,216,24,6,certified_optimal,4.0,1 + y^3 + y^6,1 + y^9 + xy + xy^19,2288,1053,k>=10
+7,Z2xZ54,2,54,216,36,4,certified_optimal,2.667,1 + y^9 + y^18,1 + y + y^27 + xy,292,198,k>=10
+7,Z2xZ54,2,54,216,72,2,certified_optimal,1.333,1 + y^9 + y^18,1 + y^27 + xy + xy^28,187,90,k>=10
+7,Z3xZ36,3,36,216,8,20,optimum_upper_bound,14.815,1 + y + y^5,1 + y^7 + xy + x^2y^21,117837,94893,k>=6
+7,Z3xZ36,3,36,216,12,16,certified_optimal,14.222,1 + y^4 + x,1 + y^3 + y^6 + xy^25,54591,42949,k>=6
+7,Z3xZ36,3,36,216,16,12,certified_optimal,10.667,1 + y^2 + y^10,1 + y^3 + x + xy^9,15296,8730,k>=6
+7,Z3xZ36,3,36,216,20,6,certified_optimal,3.333,1 + y^4 + y^8,1 + y + x + x^2y^13,1458,1458,k>=6
+7,Z3xZ36,3,36,216,24,6,certified_optimal,4.0,1 + y^2 + y^4,1 + y^6 + xy + xy^13,6685,1926,k>=6
+7,Z3xZ36,3,36,216,28,6,certified_optimal,4.667,1 + y^4 + y^8,1 + y^6 + xy + xy^7,414,414,k>=6
+7,Z3xZ36,3,36,216,36,4,certified_optimal,2.667,1 + x + x^2y^9,1 + y + y^9 + y^10,1042,252,k>=6
+7,Z3xZ36,3,36,216,40,4,certified_optimal,2.963,1 + x + x^2y^18,1 + y + y^9 + y^10,72,54,k>=6
+7,Z3xZ36,3,36,216,44,2,certified_optimal,0.815,1 + x + x^2,1 + y + y^10 + y^27,9,9,k>=6
+7,Z3xZ36,3,36,216,48,3,certified_optimal,2.0,1 + y^4 + y^8,1 + y^12 + xy + xy^13,468,135,k>=6
+7,Z3xZ36,3,36,216,52,2,certified_optimal,0.963,1 + x + x^2,1 + y + xy^12 + xy^13,36,36,k>=6
+7,Z3xZ36,3,36,216,72,2,certified_optimal,1.333,1 + x + x^2y^18,1 + y + y^18 + y^19,94,9,k>=6
+7,Z3xZ36,3,36,216,76,2,certified_optimal,1.407,1 + x + x^2,1 + y + y^18 + y^19,9,9,k>=6
+7,Z6xZ18,6,18,216,12,18,certified_optimal,18.0,1 + y + x^3y^2,1 + y^4 + x + x^2y^7,30106,25425,k>=10
+7,Z6xZ18,6,18,216,16,12,certified_optimal,10.667,1 + y + y^2,1 + xy + x^3y^3 + x^4y^7,28444,16182,k>=10
+7,Z6xZ18,6,18,216,20,6,certified_optimal,3.333,1 + x + x^2y^9,1 + y + xy^3 + x^4y^4,414,414,k>=10
+7,Z6xZ18,6,18,216,24,6,certified_optimal,4.0,1 + y + y^2,1 + y^3 + x + xy^6,15653,6768,k>=10
+7,Z6xZ18,6,18,216,28,6,certified_optimal,4.667,1 + y^2 + y^4,1 + y^3 + x + xy^3,576,576,k>=10
+7,Z6xZ18,6,18,216,32,3,certified_optimal,1.333,1 + x + x^2y^9,1 + y^2 + x^2y^6 + x^2y^8,1809,774,k>=10
+7,Z6xZ18,6,18,216,36,4,certified_optimal,2.667,1 + x + x^2,1 + y + y^9 + x^3y,593,36,k>=10
+7,Z6xZ18,6,18,216,40,4,certified_optimal,2.963,1 + x + x^2,1 + y + y^9 + x^3y^10,216,162,k>=10
+7,Z6xZ18,6,18,216,72,2,certified_optimal,1.333,1 + x + x^2,1 + y + x^3 + x^3y,320,63,k>=10
+7,Z6xZ18,6,18,216,76,2,certified_optimal,1.407,1 + x^2 + x^4,1 + y + x^3 + x^3y,27,27,k>=10
+7,Z1xZ112,1,112,224,12,8,certified_optimal,3.429,1 + y^2 + y^6,1 + y + y^14 + y^29,8512,2456,k>=10
+7,Z1xZ112,1,112,224,18,8,certified_optimal,5.143,1 + y^4 + y^12,1 + y^7 + y^14 + y^49,64,64,k>=10
+7,Z1xZ112,1,112,224,24,4,certified_optimal,1.714,1 + y^4 + y^12,1 + y + y^28 + y^29,716,244,k>=10
+7,Z1xZ112,1,112,224,30,4,certified_optimal,2.143,1 + y^8 + y^24,1 + y^7 + y^28 + y^35,8,8,k>=10
+7,Z1xZ112,1,112,224,48,2,certified_optimal,0.857,1 + y^8 + y^24,1 + y + y^56 + y^57,67,26,k>=10
+7,Z1xZ112,1,112,224,54,2,certified_optimal,0.964,1 + y^16 + y^48,1 + y^7 + y^56 + y^63,2,2,k>=10
+7,Z2xZ56,2,56,224,6,22,optimum_upper_bound,12.964,1 + y + y^10,1 + y^17 + xy^2 + xy^25,69800,69800,k>=6
+7,Z2xZ56,2,56,224,12,19,optimum_upper_bound,19.339,1 + y + xy^3,1 + y^9 + xy^22 + xy^47,37348,22864,k>=6
+7,Z2xZ56,2,56,224,18,8,certified_optimal,5.143,1 + y^2 + y^6,1 + y^7 + x + xy^21,180,180,k>=6
+7,Z2xZ56,2,56,224,24,8,certified_optimal,6.857,1 + y^4 + y^12,1 + y + y^14 + xy,3529,800,k>=6
+7,Z2xZ56,2,56,224,30,4,certified_optimal,2.143,1 + y^4 + y^12,1 + y^7 + x + xy^35,28,28,k>=6
+7,Z2xZ56,2,56,224,36,4,certified_optimal,2.571,1 + y^8 + y^24,1 + y^7 + y^14 + xy^21,34,12,k>=6
+7,Z2xZ56,2,56,224,48,4,certified_optimal,3.429,1 + y^8 + y^24,1 + y + y^28 + xy,301,80,k>=6
+7,Z2xZ56,2,56,224,54,2,certified_optimal,0.964,1 + y^8 + y^24,1 + y^7 + x + xy^7,4,4,k>=6
+7,Z4xZ28,4,28,224,12,18,certified_optimal,17.357,1 + y + xy^3,1 + y^5 + xy^10 + x^3y^13,15595,9997,k>=10
+7,Z4xZ28,4,28,224,18,16,certified_optimal,20.571,1 + y + xy^3,1 + y^3 + y^21 + xy^17,162,162,k>=10
+7,Z4xZ28,4,28,224,24,10,certified_optimal,10.714,1 + y + xy^3,1 + y^6 + x^2y^8 + x^2y^18,9262,5745,k>=10
+7,Z4xZ28,4,28,224,30,4,certified_optimal,2.143,1 + y^2 + y^6,1 + y^7 + x + xy^7,8,8,k>=10
+7,Z4xZ28,4,28,224,42,4,certified_optimal,3.0,1 + y^4 + y^12,1 + y^7 + x + xy^7,16,16,k>=10
+7,Z1xZ114,1,114,228,76,2,certified_optimal,1.333,1 + y^19 + y^38,1 + y + y^57 + y^58,47,45,k>=10
+7,Z1xZ114,1,114,228,80,2,certified_optimal,1.404,1 + y^38 + y^76,1 + y^3 + y^57 + y^60,9,9,k>=10
+7,Z1xZ117,1,117,234,12,13,certified_optimal,8.667,1 + y^3 + y^6,1 + y + y^18 + y^46,9617,7002,k>=10
+7,Z1xZ117,1,117,234,24,2,certified_optimal,0.41,1 + y^39 + y^78,1 + y + y^3 + y^29,72,72,k>=10
+7,Z1xZ117,1,117,234,36,2,certified_optimal,0.615,1 + y^39 + y^78,1 + y + y^9 + y^73,18,18,k>=10
+7,Z1xZ117,1,117,234,52,3,certified_optimal,2.0,1 + y^13 + y^26,1 + y + y^39 + y^40,57,54,k>=10
+7,Z3xZ39,3,39,234,12,13,certified_optimal,8.667,1 + y + y^2,1 + y^6 + xy^7 + xy^22,9617,7002,k>=10
+7,Z3xZ39,3,39,234,52,3,certified_optimal,2.0,1 + y^13 + x,1 + y + xy^13 + xy^14,132,126,k>=10
+7,Z3xZ39,3,39,234,56,2,certified_optimal,0.957,1 + y^13 + y^26,1 + y + x + x^2y,72,72,k>=10
+7,Z3xZ39,3,39,234,60,2,certified_optimal,1.026,1 + y^13 + y^26,1 + y^3 + x + xy^3,18,18,k>=10
+7,Z1xZ120,1,120,240,12,16,certified_optimal,12.8,1 + y^4 + y^20,1 + y^3 + y^6 + y^33,9116,9116,k>=10
+7,Z1xZ120,1,120,240,16,10,certified_optimal,6.667,1 + y^4 + y^8,1 + y + y^12 + y^49,15234,5182,k>=10
+7,Z1xZ120,1,120,240,20,10,certified_optimal,8.333,1 + y^8 + y^16,1 + y^3 + y^12 + y^39,5026,4250,k>=10
+7,Z1xZ120,1,120,240,24,8,certified_optimal,6.4,1 + y^10 + y^20,1 + y^3 + y^15 + y^48,796,254,k>=10
+7,Z1xZ120,1,120,240,28,4,certified_optimal,1.867,1 + y^20 + y^40,1 + y^3 + y^18 + y^45,32,32,k>=10
+7,Z1xZ120,1,120,240,32,5,certified_optimal,3.333,1 + y^8 + y^16,1 + y + y^24 + y^25,1153,416,k>=10
+7,Z1xZ120,1,120,240,36,2,certified_optimal,0.6,1 + y^40 + y^80,1 + y^3 + y^15 + y^108,4,4,k>=10
+7,Z1xZ120,1,120,240,40,4,certified_optimal,2.667,1 + y^10 + y^20,1 + y + y^30 + y^31,497,209,k>=10
+7,Z1xZ120,1,120,240,44,4,certified_optimal,2.933,1 + y^20 + y^40,1 + y^3 + y^30 + y^33,16,16,k>=10
+7,Z1xZ120,1,120,240,48,2,certified_optimal,0.8,1 + y^40 + y^80,1 + y^3 + y^48 + y^75,49,4,k>=10
+7,Z1xZ120,1,120,240,80,2,certified_optimal,1.333,1 + y^20 + y^40,1 + y + y^60 + y^61,50,20,k>=10
+7,Z1xZ120,1,120,240,84,2,certified_optimal,1.4,1 + y^40 + y^80,1 + y^3 + y^60 + y^63,4,4,k>=10
+7,Z2xZ60,2,60,240,12,20,optimum_upper_bound,20.0,1 + y^2 + xy^10,1 + y^5 + xy^18 + xy^41,9072,9072,k>=10
+7,Z2xZ60,2,60,240,16,18,certified_optimal,21.6,1 + y + xy^4,1 + y^5 + xy^43 + xy^54,59796,28230,k>=10
+7,Z2xZ60,2,60,240,20,12,certified_optimal,12.0,1 + y^5 + xy^10,1 + y + xy^7 + xy^48,3014,2588,k>=10
+7,Z2xZ60,2,60,240,24,10,certified_optimal,10.0,1 + y^5 + xy^10,1 + y^2 + y^6 + y^44,2916,1708,k>=10
+7,Z2xZ60,2,60,240,28,4,certified_optimal,1.867,1 + y^10 + xy^20,1 + y^3 + y^18 + y^45,28,28,k>=10
+7,Z2xZ60,2,60,240,32,4,certified_optimal,2.133,1 + y^4 + y^16,1 + y + y^30 + xy,2928,219,k>=10
+7,Z2xZ60,2,60,240,40,4,certified_optimal,2.667,1 + y^5 + y^10,1 + y^15 + xy + xy^16,1747,994,k>=10
+7,Z2xZ60,2,60,240,44,4,certified_optimal,2.933,1 + y^10 + y^20,1 + y^3 + x + xy^33,64,64,k>=10
+7,Z2xZ60,2,60,240,48,2,certified_optimal,0.8,1 + y^20 + y^40,1 + y^3 + y^15 + xy^18,277,40,k>=10
+7,Z2xZ60,2,60,240,52,2,certified_optimal,0.867,1 + y^20 + y^40,1 + y^3 + xy^15 + xy^48,8,8,k>=10
+7,Z2xZ60,2,60,240,80,2,certified_optimal,1.333,1 + y^20 + y^40,1 + y + y^30 + xy,212,64,k>=10
+7,Z2xZ60,2,60,240,84,2,certified_optimal,1.4,1 + y^20 + y^40,1 + y^3 + x + xy^3,8,8,k>=10
+7,Z1xZ124,1,124,248,10,22,optimum_upper_bound,19.516,1 + y + y^12,1 + y^14 + y^51 + y^104,22666,22666,k>=10
+7,Z1xZ124,1,124,248,20,2,certified_optimal,0.323,1 + y^2 + y^24,1 + y + y^62 + y^63,1208,63,k>=10
+7,Z1xZ124,1,124,248,30,2,certified_optimal,0.484,1 + y^4 + y^48,1 + y^31 + y^62 + y^93,1,1,k>=10
+7,Z2xZ62,2,62,248,10,21,optimum_upper_bound,17.782,1 + y + y^12,1 + y^3 + y^44 + xy^5,8663,8663,k>=10
+7,Z2xZ62,2,62,248,20,15,certified_optimal,18.145,1 + y + xy^12,1 + y^19 + xy^3 + xy^38,3406,1741,k>=10
+7,Z2xZ62,2,62,248,30,2,certified_optimal,0.484,1 + y^2 + y^24,1 + y^31 + x + xy^31,1,1,k>=10
+7,Z1xZ126,1,126,252,10,21,optimum_upper_bound,17.5,1 + y + y^5,1 + y^6 + y^29 + y^59,9415,9415,k>=10
+7,Z1xZ126,1,126,252,12,21,optimum_upper_bound,21.0,1 + y + y^6,1 + y^8 + y^25 + y^103,67800,54287,k>=10
+7,Z1xZ126,1,126,252,14,18,certified_optimal,18.0,1 + y^2 + y^10,1 + y + y^24 + y^55,369,369,k>=10
+7,Z1xZ126,1,126,252,16,18,certified_optimal,20.571,1 + y + y^8,1 + y^10 + y^42 + y^61,2065,2065,k>=10
+7,Z1xZ126,1,126,252,18,14,certified_optimal,14.0,1 + y^3 + y^15,1 + y + y^9 + y^82,5263,2916,k>=10
+7,Z1xZ126,1,126,252,20,15,certified_optimal,17.857,1 + y^2 + y^16,1 + y^5 + y^18 + y^107,549,249,k>=10
+7,Z1xZ126,1,126,252,24,9,certified_optimal,7.714,1 + y^6 + y^30,1 + y + y^28 + y^99,4529,1245,k>=10
+7,Z1xZ126,1,126,252,28,6,certified_optimal,4.0,1 + y^7 + y^14,1 + y + y^21 + y^43,1072,954,k>=10
+7,Z1xZ126,1,126,252,30,7,certified_optimal,5.833,1 + y^6 + y^30,1 + y + y^18 + y^55,217,66,k>=10
+7,Z1xZ126,1,126,252,32,6,certified_optimal,4.571,1 + y^14 + y^28,1 + y^3 + y^21 + y^24,136,45,k>=10
+7,Z1xZ126,1,126,252,36,3,certified_optimal,1.286,1 + y^6 + y^18,1 + y + y^42 + y^43,458,66,k>=10
+7,Z1xZ126,1,126,252,54,2,certified_optimal,0.857,1 + y^9 + y^27,1 + y + y^63 + y^64,73,39,k>=10
+7,Z1xZ126,1,126,252,56,3,certified_optimal,2.0,1 + y^14 + y^28,1 + y + y^42 + y^43,62,27,k>=10
+7,Z1xZ126,1,126,252,60,2,certified_optimal,0.952,1 + y^18 + y^54,1 + y^7 + y^63 + y^70,19,3,k>=10
+7,Z1xZ126,1,126,252,84,2,certified_optimal,1.333,1 + y^21 + y^42,1 + y + y^63 + y^64,59,36,k>=10
+7,Z3xZ42,3,42,252,10,21,optimum_upper_bound,17.5,1 + y + xy^3,1 + y^3 + xy^30 + x^2y^4,11824,11824,k>=10
+7,Z3xZ42,3,42,252,12,20,optimum_upper_bound,19.048,1 + y + y^3,1 + y^10 + xy + x^2y^36,45319,36090,k>=10
+7,Z3xZ42,3,42,252,14,18,certified_optimal,18.0,1 + y + y^5,1 + y^7 + xy + x^2y^36,2709,2709,k>=10
+7,Z3xZ42,3,42,252,16,18,certified_optimal,20.571,1 + y + y^5,1 + y^6 + xy^4 + x^2y^25,10512,6618,k>=10
+7,Z3xZ42,3,42,252,18,14,certified_optimal,14.0,1 + y + y^5,1 + y^3 + xy^11 + xy^26,7513,3393,k>=10
+7,Z3xZ42,3,42,252,20,14,certified_optimal,15.556,1 + y + y^5,1 + y^8 + xy^5 + x^2y^12,2315,1505,k>=10
+7,Z3xZ42,3,42,252,22,10,certified_optimal,8.73,1 + y^2 + y^10,1 + y^3 + xy + xy^34,315,315,k>=10
+7,Z3xZ42,3,42,252,24,10,certified_optimal,9.524,1 + y^2 + y^10,1 + y + xy^5 + x^2y^26,3434,1311,k>=10
+7,Z3xZ42,3,42,252,26,6,certified_optimal,3.714,1 + y^2 + y^10,1 + y^7 + xy + xy^36,18,18,k>=10
+7,Z3xZ42,3,42,252,28,6,certified_optimal,4.0,1 + y^2 + y^10,1 + y^7 + x + xy^35,2293,1965,k>=10
+7,Z3xZ42,3,42,252,30,7,certified_optimal,5.833,1 + y^2 + y^10,1 + y^6 + xy + xy^31,271,120,k>=10
+7,Z3xZ42,3,42,252,32,6,certified_optimal,4.571,1 + y^14 + x,1 + y^3 + y^21 + xy^38,1005,660,k>=10
+7,Z3xZ42,3,42,252,34,2,certified_optimal,0.54,1 + y^2 + y^10,1 + y^21 + xy + xy^22,18,18,k>=10
+7,Z3xZ42,3,42,252,36,4,certified_optimal,2.286,1 + y^6 + y^18,1 + y^7 + x + xy^35,929,279,k>=10
+7,Z3xZ42,3,42,252,40,3,certified_optimal,1.429,1 + y^2 + y^10,1 + y^14 + xy + xy^15,87,33,k>=10
+7,Z3xZ42,3,42,252,48,3,certified_optimal,1.714,1 + y^6 + y^18,1 + y^7 + x + xy^7,85,21,k>=10
+7,Z3xZ42,3,42,252,56,3,certified_optimal,2.0,1 + y^14 + x,1 + y + xy^14 + xy^15,200,63,k>=10
+7,Z3xZ42,3,42,252,60,2,certified_optimal,0.952,1 + y^14 + y^28,1 + y + x + x^2y,58,36,k>=10
+7,Z3xZ42,3,42,252,64,2,certified_optimal,1.016,1 + y^14 + y^28,1 + y^3 + x + xy^3,45,9,k>=10
+7,Z3xZ42,3,42,252,84,2,certified_optimal,1.333,1 + y^7 + y^14,1 + y^21 + xy + xy^22,44,18,k>=10
+7,Z3xZ42,3,42,252,88,2,certified_optimal,1.397,1 + y^14 + y^28,1 + y^21 + xy + xy^22,18,18,k>=10
+7,Z1xZ127,1,127,254,14,21,optimum_upper_bound,24.307,1 + y + y^7,1 + y^16 + y^61 + y^101,1953,1953,k>=10
+7,Z1xZ132,1,132,264,12,20,optimum_upper_bound,18.182,1 + y^4 + y^20,1 + y^3 + y^18 + y^45,1333,1333,k>=10
+7,Z1xZ132,1,132,264,16,11,certified_optimal,7.333,1 + y^4 + y^8,1 + y + y^12 + y^49,6170,3295,k>=10
+7,Z1xZ132,1,132,264,44,4,certified_optimal,2.667,1 + y^11 + y^22,1 + y + y^33 + y^34,538,500,k>=10
+7,Z1xZ132,1,132,264,48,4,certified_optimal,2.909,1 + y^22 + y^44,1 + y^3 + y^33 + y^36,30,30,k>=10
+7,Z1xZ132,1,132,264,52,2,certified_optimal,0.788,1 + y^44 + y^88,1 + y^3 + y^33 + y^102,5,5,k>=10
+7,Z1xZ132,1,132,264,56,2,certified_optimal,0.848,1 + y^44 + y^88,1 + y^3 + y^36 + y^99,5,5,k>=10
+7,Z1xZ132,1,132,264,88,2,certified_optimal,1.333,1 + y^22 + y^44,1 + y + y^66 + y^67,55,25,k>=10
+7,Z1xZ132,1,132,264,92,2,certified_optimal,1.394,1 + y^44 + y^88,1 + y^3 + y^66 + y^69,5,5,k>=10
+7,Z2xZ66,2,66,264,12,18,certified_optimal,14.727,1 + y^2 + y^10,1 + y^3 + xy^6 + xy^21,1348,1348,k>=10
+7,Z2xZ66,2,66,264,44,4,certified_optimal,2.667,1 + y^11 + y^22,1 + y + y^33 + xy,259,240,k>=10
+7,Z2xZ66,2,66,264,48,4,certified_optimal,2.909,1 + y^11 + y^22,1 + y^3 + x + xy^36,90,90,k>=10
+7,Z2xZ66,2,66,264,88,2,certified_optimal,1.333,1 + y^11 + y^22,1 + y^33 + xy + xy^34,199,135,k>=10
+7,Z2xZ66,2,66,264,92,2,certified_optimal,1.394,1 + y^22 + y^44,1 + y^3 + x + xy^3,15,15,k>=10
+7,Z1xZ135,1,135,270,12,18,certified_optimal,14.4,1 + y^5 + y^10,1 + y^3 + y^17 + y^71,17951,13896,k>=10
+7,Z1xZ135,1,135,270,20,9,certified_optimal,6.0,1 + y^5 + y^10,1 + y + y^15 + y^46,2044,1728,k>=10
+7,Z1xZ135,1,135,270,24,3,certified_optimal,0.8,1 + y^3 + y^12,1 + y + y^45 + y^46,834,90,k>=10
+7,Z1xZ135,1,135,270,36,5,certified_optimal,3.333,1 + y^9 + y^18,1 + y + y^27 + y^28,835,540,k>=10
+7,Z1xZ135,1,135,270,60,3,certified_optimal,2.0,1 + y^15 + y^30,1 + y + y^45 + y^46,66,36,k>=10
+7,Z3xZ45,3,45,270,12,22,optimum_upper_bound,21.511,1 + y + xy^3,1 + y^7 + xy^20 + x^2y^44,114292,96003,k>=10
+7,Z3xZ45,3,45,270,16,20,optimum_upper_bound,23.704,1 + y + y^19,1 + y^6 + xy^3 + x^2y^38,20700,20700,k>=10
+7,Z3xZ45,3,45,270,20,15,certified_optimal,16.667,1 + y^3 + xy^9,1 + y + y^9 + x^2y^25,12547,11421,k>=10
+7,Z3xZ45,3,45,270,24,6,certified_optimal,3.2,1 + y^5 + y^10,1 + y + x + x^2y^16,8808,3096,k>=10
+7,Z3xZ45,3,45,270,28,6,certified_optimal,3.733,1 + y^5 + y^10,1 + y^3 + x + xy^18,1053,1053,k>=10
+7,Z3xZ45,3,45,270,32,3,certified_optimal,1.067,1 + y^9 + xy^12,1 + y^5 + x + xy^5,90,90,k>=10
+7,Z3xZ45,3,45,270,36,5,certified_optimal,3.333,1 + x + x^2y^9,1 + y + y^9 + y^10,2648,504,k>=10
+7,Z3xZ45,3,45,270,52,2,certified_optimal,0.77,1 + x + x^2,1 + y + y^9 + y^28,36,36,k>=10
+7,Z3xZ45,3,45,270,60,3,certified_optimal,2.0,1 + y^5 + y^10,1 + y^15 + xy + xy^16,528,252,k>=10
+7,Z3xZ45,3,45,270,64,2,certified_optimal,0.948,1 + x + x^2,1 + y + xy^15 + xy^16,72,72,k>=10
+7,Z1xZ138,1,138,276,92,2,certified_optimal,1.333,1 + y^23 + y^46,1 + y + y^69 + y^70,57,55,k>=10
+7,Z1xZ138,1,138,276,96,2,certified_optimal,1.391,1 + y^46 + y^92,1 + y^3 + y^69 + y^72,11,11,k>=10
+7,Z1xZ140,1,140,280,12,10,certified_optimal,4.286,1 + y^2 + y^6,1 + y + y^14 + y^29,22168,6616,k>=10
+7,Z1xZ140,1,140,280,18,10,certified_optimal,6.429,1 + y^4 + y^12,1 + y^7 + y^14 + y^49,94,94,k>=10
+7,Z1xZ140,1,140,280,24,5,certified_optimal,2.143,1 + y^4 + y^12,1 + y + y^28 + y^29,1186,418,k>=10
+7,Z1xZ140,1,140,280,30,4,certified_optimal,1.714,1 + y^5 + y^15,1 + y + y^35 + y^36,838,488,k>=10
+7,Z1xZ140,1,140,280,36,4,certified_optimal,2.057,1 + y^10 + y^30,1 + y^7 + y^35 + y^42,12,12,k>=10
+7,Z1xZ140,1,140,280,42,4,certified_optimal,2.4,1 + y^20 + y^60,1 + y^7 + y^42 + y^105,2,2,k>=10
+7,Z1xZ140,1,140,280,48,4,certified_optimal,2.743,1 + y^20 + y^60,1 + y^7 + y^35 + y^112,2,2,k>=10
+7,Z1xZ140,1,140,280,60,2,certified_optimal,0.857,1 + y^10 + y^30,1 + y + y^70 + y^71,80,26,k>=10
+7,Z1xZ140,1,140,280,66,2,certified_optimal,0.943,1 + y^20 + y^60,1 + y^7 + y^70 + y^77,2,2,k>=10
+7,Z2xZ70,2,70,280,12,23,optimum_upper_bound,22.671,1 + y + xy^3,1 + y^15 + xy^47 + xy^65,61044,37256,k>=10
+7,Z2xZ70,2,70,280,18,10,certified_optimal,6.429,1 + y^2 + y^6,1 + y^7 + x + xy^21,98,98,k>=10
+7,Z2xZ70,2,70,280,30,4,certified_optimal,1.714,1 + y^5 + y^15,1 + y + y^35 + xy,447,272,k>=10
+7,Z2xZ70,2,70,280,36,4,certified_optimal,2.057,1 + y^5 + y^15,1 + y^7 + x + xy^42,36,36,k>=10
+7,Z2xZ70,2,70,280,60,4,certified_optimal,3.429,1 + y^10 + y^30,1 + y + y^35 + xy,310,134,k>=10
+7,Z2xZ70,2,70,280,66,2,certified_optimal,0.943,1 + y^10 + y^30,1 + y^7 + x + xy^7,6,6,k>=10
+7,Z1xZ144,1,144,288,12,22,optimum_upper_bound,20.167,1 + y^4 + y^44,1 + y^3 + y^9 + y^126,48392,36192,k>=10
+7,Z1xZ144,1,144,288,16,12,certified_optimal,8.0,1 + y^4 + y^8,1 + y + y^36 + y^61,12550,6660,k>=10
+7,Z1xZ144,1,144,288,20,12,certified_optimal,10.0,1 + y^8 + y^40,1 + y^3 + y^12 + y^39,324,324,k>=10
+7,Z1xZ144,1,144,288,24,8,certified_optimal,5.333,1 + y^6 + y^12,1 + y + y^18 + y^55,6274,2160,k>=10
+7,Z1xZ144,1,144,288,32,6,certified_optimal,4.0,1 + y^8 + y^16,1 + y + y^24 + y^49,1232,636,k>=10
+7,Z1xZ144,1,144,288,36,6,certified_optimal,4.5,1 + y^16 + y^32,1 + y^3 + y^24 + y^27,94,30,k>=10
+7,Z1xZ144,1,144,288,48,4,certified_optimal,2.667,1 + y^12 + y^24,1 + y + y^36 + y^37,628,216,k>=10
+7,Z1xZ144,1,144,288,64,3,certified_optimal,2.0,1 + y^16 + y^32,1 + y + y^48 + y^49,71,36,k>=10
+7,Z1xZ144,1,144,288,96,2,certified_optimal,1.333,1 + y^24 + y^48,1 + y + y^72 + y^73,68,24,k>=10
+7,Z2xZ72,2,72,288,12,22,optimum_upper_bound,20.167,1 + y^2 + xy^16,1 + y^6 + y^25 + xy^67,40902,32502,k>=10
+7,Z2xZ72,2,72,288,16,12,certified_optimal,8.0,1 + y^4 + y^8,1 + y + y^6 + xy^19,47098,17706,k>=10
+7,Z2xZ72,2,72,288,20,12,certified_optimal,10.0,1 + y^4 + y^8,1 + y^3 + xy^12 + xy^51,1176,1176,k>=10
+7,Z2xZ72,2,72,288,24,8,certified_optimal,5.333,1 + y^3 + y^6,1 + y^9 + xy + xy^28,21782,10080,k>=10
+7,Z2xZ72,2,72,288,32,6,certified_optimal,4.0,1 + y^8 + y^16,1 + y + y^12 + xy,4017,1362,k>=10
+7,Z2xZ72,2,72,288,36,6,certified_optimal,4.5,1 + y^8 + y^16,1 + y^3 + x + xy^27,202,60,k>=10
+7,Z2xZ72,2,72,288,48,4,certified_optimal,2.667,1 + y^12 + y^24,1 + y + y^18 + xy,2666,708,k>=10
+7,Z2xZ72,2,72,288,96,2,certified_optimal,1.333,1 + y^24 + y^48,1 + y + y^36 + xy,278,72,k>=10
+7,Z3xZ48,3,48,288,12,21,optimum_upper_bound,18.375,1 + y^4 + xy^8,1 + y^3 + xy^18 + x^2y^45,66296,54096,k>=10
+7,Z3xZ48,3,48,288,16,16,certified_optimal,14.222,1 + y^2 + y^10,1 + y^3 + xy + xy^22,34572,15276,k>=10
+7,Z3xZ48,3,48,288,20,12,certified_optimal,10.0,1 + y^8 + x,1 + y^3 + y^12 + xy^23,4152,4152,k>=10
+7,Z3xZ48,3,48,288,24,8,certified_optimal,5.333,1 + y^2 + y^4,1 + y^6 + xy + xy^19,7612,2352,k>=10
+7,Z3xZ48,3,48,288,28,8,certified_optimal,6.222,1 + y^4 + y^8,1 + y^6 + xy + xy^19,480,480,k>=10
+7,Z3xZ48,3,48,288,32,6,certified_optimal,4.0,1 + y^8 + x,1 + y + y^24 + xy^9,3054,1110,k>=10
+7,Z3xZ48,3,48,288,36,6,certified_optimal,4.5,1 + y^16 + x,1 + y^3 + y^24 + xy^43,490,426,k>=10
+7,Z3xZ48,3,48,288,40,4,certified_optimal,2.222,1 + y^8 + y^16,1 + y^3 + x + xy^27,333,72,k>=10
+7,Z3xZ48,3,48,288,44,2,certified_optimal,0.611,1 + y^16 + y^32,1 + y^3 + xy^8 + xy^11,12,12,k>=10
+7,Z3xZ48,3,48,288,48,4,certified_optimal,2.667,1 + y^4 + y^8,1 + y^12 + xy + xy^13,667,168,k>=10
+7,Z3xZ48,3,48,288,52,4,certified_optimal,2.889,1 + y^8 + y^16,1 + y^12 + xy + xy^13,48,48,k>=10
+7,Z3xZ48,3,48,288,64,3,certified_optimal,2.0,1 + y^16 + x,1 + y + xy^16 + xy^17,221,84,k>=10
+7,Z3xZ48,3,48,288,68,2,certified_optimal,0.944,1 + y^16 + y^32,1 + y + x + x^2y,48,48,k>=10
+7,Z3xZ48,3,48,288,72,2,certified_optimal,1.0,1 + y^16 + y^32,1 + y^3 + x + xy^3,40,12,k>=10
+7,Z3xZ48,3,48,288,96,2,certified_optimal,1.333,1 + y^8 + y^16,1 + y^24 + xy + xy^25,53,12,k>=10
+7,Z3xZ48,3,48,288,100,2,certified_optimal,1.389,1 + y^16 + y^32,1 + y^24 + xy + xy^25,12,12,k>=10
+7,Z4xZ36,4,36,288,12,23,optimum_upper_bound,22.042,1 + y + xy^2,1 + y^8 + y^21 + x^3y^17,17118,14082,k>=10
+7,Z4xZ36,4,36,288,16,18,certified_optimal,18.0,1 + y + xy^2,1 + y^3 + xy^15 + x^3y^6,61412,37881,k>=10
+7,Z4xZ36,4,36,288,20,14,certified_optimal,13.611,1 + y^2 + x^2y^4,1 + y^3 + xy^6 + x^3y^15,540,540,k>=10
+7,Z4xZ36,4,36,288,24,8,certified_optimal,5.333,1 + y^3 + y^6,1 + y^9 + xy + x^3y^10,9486,4452,k>=10
+7,Z4xZ36,4,36,288,28,6,certified_optimal,3.5,1 + y^4 + y^8,1 + y^3 + x + xy^9,432,432,k>=10
+7,Z4xZ36,4,36,288,48,4,certified_optimal,2.667,1 + y^3 + y^6,1 + y^9 + xy + xy^10,5269,2244,k>=10
+7,Z6xZ24,6,24,288,12,22,optimum_upper_bound,20.167,1 + y + x^3y^2,1 + y^5 + x + x^2y^20,66474,58074,k>=10
+7,Z6xZ24,6,24,288,16,16,certified_optimal,14.222,1 + y + y^5,1 + x + x^3y^3 + x^4y^18,132765,67278,k>=10
+7,Z6xZ24,6,24,288,20,12,certified_optimal,10.0,1 + y^4 + x,1 + y + xy^4 + x^2y^21,5568,5568,k>=10
+7,Z6xZ24,6,24,288,24,8,certified_optimal,5.333,1 + y + y^2,1 + y^3 + x + xy^9,29322,13260,k>=10
+7,Z6xZ24,6,24,288,28,8,certified_optimal,6.222,1 + y^2 + y^4,1 + y^3 + x + xy^9,1320,1320,k>=10
+7,Z6xZ24,6,24,288,32,6,certified_optimal,4.0,1 + y^8 + x,1 + y + xy^8 + xy^9,13812,3852,k>=10
+7,Z6xZ24,6,24,288,36,6,certified_optimal,4.5,1 + y^8 + x^2,1 + y^3 + xy^4 + xy^7,658,516,k>=10
+7,Z6xZ24,6,24,288,40,4,certified_optimal,2.222,1 + y^8 + x^3y^4,1 + y^3 + xy^4 + xy^7,1554,780,k>=10
+7,Z6xZ24,6,24,288,48,4,certified_optimal,2.667,1 + y^4 + y^8,1 + y^6 + xy + x^4y,2981,588,k>=10
+7,Z6xZ24,6,24,288,52,4,certified_optimal,2.889,1 + y^4 + y^8,1 + xy + x^3 + x^4y^13,192,192,k>=10
+7,Z6xZ24,6,24,288,56,2,certified_optimal,0.778,1 + y^8 + y^16,1 + y^6 + xy + x^4y^7,228,72,k>=10
+7,Z6xZ24,6,24,288,96,2,certified_optimal,1.333,1 + y^8 + y^16,1 + y^12 + xy + x^4y,230,48,k>=10
+7,Z6xZ24,6,24,288,100,2,certified_optimal,1.389,1 + y^8 + y^16,1 + xy + x^3 + x^4y,24,24,k>=10
+7,Z12xZ12,12,12,288,12,23,optimum_upper_bound,22.042,1 + y + x,1 + xy^3 + x^5y^2 + x^9y^8,27996,24960,k>=10
+7,Z12xZ12,12,12,288,16,18,certified_optimal,18.0,1 + y + x,1 + y^3 + x^3 + x^5y^5,159064,104955,k>=10
+7,Z12xZ12,12,12,288,20,16,certified_optimal,17.778,1 + y^2 + x^2,1 + y^3 + x^3 + x^5y^5,4074,4074,k>=10
+7,Z12xZ12,12,12,288,24,12,certified_optimal,12.0,1 + y + x^3y^2,1 + y + x + x^11y^4,16084,8301,k>=10
+7,Z12xZ12,12,12,288,28,8,certified_optimal,6.222,1 + y + y^5,1 + x + x^6 + x^7y^3,1944,1944,k>=10
+7,Z12xZ12,12,12,288,32,8,certified_optimal,7.111,1 + y + x^3y^2,1 + y^2 + x^2 + x^10y^8,23315,10545,k>=10
+7,Z12xZ12,12,12,288,36,6,certified_optimal,4.5,1 + y^2 + x^6y^4,1 + y^3 + x + x^7y^9,308,168,k>=10
+7,Z12xZ12,12,12,288,48,4,certified_optimal,2.667,1 + y + y^2,1 + y^3 + x + xy^3,5848,1908,k>=10
+7,Z12xZ12,12,12,288,52,4,certified_optimal,2.889,1 + y^2 + y^4,1 + y^3 + x + xy^3,48,48,k>=10
+7,Z12xZ12,12,12,288,60,2,certified_optimal,0.833,1 + y^4 + y^8,1 + y^3 + x + xy^3,300,288,k>=10
+7,Z1xZ146,1,146,292,18,18,certified_optimal,19.973,1 + y + y^9,1 + y^4 + y^38 + y^127,522,522,k>=10
+7,Z1xZ147,1,147,294,10,24,optimum_upper_bound,19.592,1 + y + y^5,1 + y^6 + y^29 + y^122,12195,12195,k>=10
+7,Z1xZ147,1,147,294,12,23,optimum_upper_bound,21.592,1 + y^3 + y^9,1 + y + y^56 + y^82,11319,11319,k>=10
+7,Z1xZ147,1,147,294,16,14,certified_optimal,10.667,1 + y^7 + y^14,1 + y^3 + y^12 + y^39,2744,2744,k>=10
+7,Z1xZ147,1,147,294,18,7,certified_optimal,3.0,1 + y^3 + y^9,1 + y + y^21 + y^22,2934,1323,k>=10
+7,Z1xZ147,1,147,294,28,7,certified_optimal,4.667,1 + y^7 + y^14,1 + y + y^21 + y^43,2528,2268,k>=10
+7,Z1xZ147,1,147,294,42,3,certified_optimal,1.286,1 + y^7 + y^21,1 + y + y^49 + y^50,265,168,k>=10
+7,Z1xZ147,1,147,294,46,3,certified_optimal,1.408,1 + y^7 + y^35,1 + y + y^49 + y^99,21,21,k>=10
+7,Z7xZ21,7,21,294,10,25,optimum_upper_bound,21.259,1 + y + xy^2,1 + y^9 + xy^5 + x^2y^5,18638,18638,k>=10
+7,Z7xZ21,7,21,294,12,24,optimum_upper_bound,23.51,1 + y + x,1 + y^3 + x^4y^8 + x^6y^15,86540,86540,k>=10
+7,Z7xZ21,7,21,294,16,21,optimum_upper_bound,24.0,1 + y + xy^2,1 + y^4 + x^4 + x^5y^16,8424,8424,k>=10
+7,Z7xZ21,7,21,294,18,19,certified_optimal,22.102,1 + y^3 + x,1 + y^2 + xy^5 + x^2y^19,20636,18213,k>=10
+7,Z7xZ21,7,21,294,22,10,certified_optimal,7.483,1 + y + y^5,1 + y + x + x^3y^4,1617,1617,k>=10
+7,Z7xZ21,7,21,294,24,9,certified_optimal,6.612,1 + y + y^3,1 + x + x^2 + x^4y^7,4610,4610,k>=10
+7,Z7xZ21,7,21,294,28,7,certified_optimal,4.667,1 + y + y^2,1 + y^3 + x + xy^6,6434,5712,k>=10
+7,Z7xZ21,7,21,294,30,9,certified_optimal,8.265,1 + y + y^5,1 + y^2 + xy + x^3y^4,1071,1071,k>=10
+7,Z7xZ21,7,21,294,34,7,certified_optimal,5.667,1 + y + y^5,1 + y^3 + x + xy^3,567,567,k>=10
+7,Z7xZ21,7,21,294,36,4,certified_optimal,1.959,1 + y^3 + y^9,1 + x + x^2y^7 + x^4y^7,974,84,k>=10
+7,Z7xZ21,7,21,294,40,3,certified_optimal,1.224,1 + y + y^5,1 + x + x^2 + x^4,14,14,k>=10
+7,Z7xZ21,7,21,294,42,4,certified_optimal,2.286,1 + y^3 + y^9,1 + y^7 + xy^2 + x^3y^20,286,189,k>=10
+7,Z7xZ21,7,21,294,46,3,certified_optimal,1.408,1 + y + y^5,1 + y^7 + x + xy^7,21,21,k>=10
+7,Z7xZ21,7,21,294,52,2,certified_optimal,0.707,1 + y^7 + y^14,1 + y^3 + x + xy^3,1260,1260,k>=10
+7,Z7xZ21,7,21,294,54,3,certified_optimal,1.653,1 + y^3 + y^9,1 + y^7 + x + xy^7,210,21,k>=10
+7,Z1xZ150,1,150,300,12,24,optimum_upper_bound,23.04,1 + y^5 + y^25,1 + y^3 + y^77 + y^131,14500,14500,k>=10
+7,Z1xZ150,1,150,300,16,10,certified_optimal,5.333,1 + y^10 + y^20,1 + y + y^7 + y^18,8751,1203,k>=10
+7,Z1xZ150,1,150,300,20,10,certified_optimal,6.667,1 + y^5 + y^10,1 + y + y^15 + y^61,10300,8680,k>=10
+7,Z1xZ150,1,150,300,24,10,certified_optimal,8.0,1 + y^10 + y^20,1 + y^3 + y^15 + y^48,1130,380,k>=10
+7,Z1xZ150,1,150,300,40,5,certified_optimal,3.333,1 + y^10 + y^20,1 + y + y^30 + y^31,1322,450,k>=10
+7,Z1xZ150,1,150,300,100,2,certified_optimal,1.333,1 + y^25 + y^50,1 + y + y^75 + y^76,62,50,k>=10
+7,Z1xZ150,1,150,300,104,2,certified_optimal,1.387,1 + y^50 + y^100,1 + y^3 + y^75 + y^78,10,10,k>=10
+7,Z5xZ30,5,30,300,12,24,optimum_upper_bound,23.04,1 + y + y^5,1 + x + x^2y^25 + x^4y^19,24440,24440,k>=10
+7,Z5xZ30,5,30,300,16,16,certified_optimal,13.653,1 + y + y^4,1 + y + x + x^4y^18,48857,35586,k>=10
+7,Z5xZ30,5,30,300,20,10,certified_optimal,6.667,1 + y + y^2,1 + y^3 + x + xy^12,19190,15760,k>=10
+7,Z5xZ30,5,30,300,24,10,certified_optimal,8.0,1 + y + y^4,1 + x + x^2y^5 + x^4y^20,5100,3640,k>=10
+7,Z5xZ30,5,30,300,28,4,certified_optimal,1.493,1 + y^5 + y^10,1 + y + x + x^2y,3360,3360,k>=10
+7,Z5xZ30,5,30,300,32,5,certified_optimal,2.667,1 + y^2 + y^8,1 + x + x^2y^5 + x^4y^5,1970,10,k>=10
+7,Z5xZ30,5,30,300,36,4,certified_optimal,1.92,1 + y^5 + y^10,1 + y^3 + x + xy^3,720,720,k>=10
+7,Z5xZ30,5,30,300,40,5,certified_optimal,3.333,1 + y^2 + y^4,1 + y^6 + xy + xy^7,3102,740,k>=10
+7,Z5xZ30,5,30,300,48,2,certified_optimal,0.64,1 + y^2 + y^8,1 + y^15 + x + xy^15,420,250,k>=10
+7,Z5xZ30,5,30,300,56,2,certified_optimal,0.747,1 + y^10 + y^20,1 + y^3 + x + xy^3,360,120,k>=10

@@ -1,0 +1,3 @@
+w=15: d > 15 PROVEN  nodes=660644194  [10s]
+w=16: d > 16 PROVEN  nodes=2848989694  [44s]
+w=17: d > 17 PROVEN  nodes=12414001386  [202s]

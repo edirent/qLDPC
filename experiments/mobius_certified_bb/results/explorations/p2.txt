@@ -1,0 +1,6 @@
+12x6 k=16: 31608 ordered pairs with exactly k=16; sampled 3000 in 0.1s
+  connected codes: 223; d range 2..4; Spearman(price,d) = -0.515 (p=1.6e-16)
+  price >= 50% quantile (7.78): mean d=3.18 vs all 3.52; share achieving max d: 0.589 vs 0.758
+  price >= 80% quantile (8.64): mean d=2.49 vs all 3.52; share achieving max d: 0.244 vs 0.758
+  price >= 95% quantile (9.60): mean d=2.83 vs all 3.52; share achieving max d: 0.417 vs 0.758
+  time 18s

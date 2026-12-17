@@ -1,0 +1,3 @@
+12x6 k=12: 224 sig-pairs -> 1024 inequivalent codes (384 connected); max d_ub=12; survivors=192  [14s]
+12x6 k=8: 1624 sig-pairs -> 20928 inequivalent codes (9888 connected); max d_ub=12; survivors=1152  [83s]
+total 98s
